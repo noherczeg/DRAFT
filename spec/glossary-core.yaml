@@ -1,0 +1,146 @@
+# DRAFT (DRAFT Remains A First Try) — Core Controlled Vocabulary
+# Single Source of Truth for specialist terms and their defining [X.X] sections.
+# Rule: Link the first use of any listed term in a subsection to its defined_in ID (e.g., austenitize [6.4]).
+
+version: "1.1"
+unit_system: "SI-only"
+
+terms:
+  # --- VOL I: STANDARDS, WATER, SHELTER, AG & MEDICINE ---
+  - term: "First-Angle Projection"
+    defined_in: "1.3"
+    definition: "Orthographic drawing standard [STD-04] where the left-side view is placed to the right of the front view, marked by a mandatory projection cone symbol."
+
+  - term: "Independent Double Check"
+    defined_in: "1.5"
+    definition: "A human-factors verification method where a second operator derives or reads a safety-critical value without seeing the first operator's result."
+
+  - term: "P-Trap"
+    defined_in: "2.2"
+    definition: "A curved sanitary drain pipe holding a minimum 50 mm water seal [STD-10] to block sewer gas from entering living spaces."
+
+  - term: "Backflow Preventer"
+    defined_in: "2.2"
+    definition: "A one-way mechanical flapper or check valve [STD-10] that stops floodwater or sewage from reversing into clean lines or buildings."
+
+  - term: "Ring-Beam"
+    defined_in: "2.4"
+    definition: "A continuous reinforced horizontal tie-beam capping masonry or timber walls to prevent outward collapse during seismic loads."
+
+  - term: "Rocket Mass Heater"
+    defined_in: "2.6"
+    definition: "An insulated J-tube wood combustion core paired with a heavy masonry thermal-mass bench for high-efficiency, low-smoke heating."
+
+  - term: "Polyculture"
+    defined_in: "3.2"
+    definition: "Growing multiple genetically distinct crop species or varieties simultaneously to prevent single-pathogen famine."
+
+  - term: "Keyline"
+    defined_in: "3.3"
+    definition: "Contour-aligned swales and subsoiling paths that slow surface runoff and direct rainwater into soil storage."
+
+  - term: "Salinization"
+    defined_in: "3.3"
+    definition: "Accumulation of dissolved soil salts from repeated irrigation without adequate drainage flushing, rendering farmland sterile."
+
+  - term: "HACCP"
+    defined_in: "3.5"
+    definition: "Hazard Analysis and Critical Control Points: a preventive food-safety method monitoring exact time, temperature, and pH limits."
+
+  - term: "ORT"
+    defined_in: "4.2"
+    definition: "Oral Rehydration Therapy: a precise water, salt, and glucose/sugar solution that reverses fatal dehydration from diarrhea."
+
+  - term: "Triage"
+    defined_in: "4.2"
+    definition: "Rapid 4-color casualty sorting [STD-13] (Red, Yellow, Green, Black) to allocate limited medical resources during mass-casualty events."
+
+  - term: "Antisepsis"
+    defined_in: "4.3"
+    definition: "Destroying or inhibiting pathogens on living tissue (skin or wounds) using chemical agents such as ethanol or dilute iodine."
+
+  # --- VOL II: METALLURGY, MANUFACTURING, CHEMISTRY & CLINICAL MEDICINE ---
+  - term: "Coppicing"
+    defined_in: "6.2"
+    definition: "Cutting hardwood trees near ground level on a fixed rotation so stumps regrow sustainably for charcoal and timber."
+
+  - term: "Refractory"
+    defined_in: "6.3"
+    definition: "High-alumina or silica ceramic brick and mortar formulated to withstand furnace temperatures above 1,200 °C without melting."
+
+  - term: "Austenitize"
+    defined_in: "6.4"
+    definition: "Heating plain carbon steel above its critical temperature (typically 750–850 °C) to form a uniform iron-carbon phase prior to quenching."
+
+  - term: "Anneal"
+    defined_in: "6.4"
+    definition: "Heating metal and cooling it slowly to relieve internal stress, soften the grain structure, and restore machinability."
+
+  - term: "Borosilicate Glass"
+    defined_in: "6.6"
+    definition: "Low-thermal-expansion glass containing boron trioxide, required for chemical labware [STD-21] that survives direct flame heating."
+
+  - term: "Surface Plate"
+    defined_in: "7.2"
+    definition: "A master flat reference plane (generated via the three-plate Whitworth scraping method) used to inspect all machined tolerances."
+
+  - term: "Fit Class"
+    defined_in: "7.4"
+    definition: "Standardized ISO hole-and-shaft tolerance pairing [STD-23] (H7/g6 clearance, H7/k6 transition, H7/p6 press fit) for interchangeable parts."
+
+  - term: "Gland Packing"
+    defined_in: "7.4"
+    definition: "Braided graphite-impregnated hemp or flax rope [STD-24] compressed around a rotating shaft or valve stem to seal fluids without rubber."
+
+  - term: "Stoichiometry"
+    defined_in: "8.1"
+    definition: "Calculating exact reactant and product masses or molar concentrations (mol/L) [STD-26] from balanced chemical equations."
+
+  - term: "Absorption Refrigeration"
+    defined_in: "8.3"
+    definition: "Zero-electricity cooling driven by a direct heat source (wood, biogas, or solar) cycling ammonia and water to maintain 2–8 °C cold-chain zones [STD-12]."
+
+  - term: "Lockout Protocol"
+    defined_in: "8.5"
+    definition: "Physical two-person key and ledger custody controlling dual-use chemical precursors or energized industrial equipment."
+
+  - term: "Autoclave"
+    defined_in: "9.3"
+    definition: "A sealed pressure chamber that kills bacterial endospores using saturated steam at 121 °C and 1.0 bar gauge for 20 minutes [STD-16]."
+
+  - term: "Luer-Lock"
+    defined_in: "9.3"
+    definition: "Standardized 6% conical taper with a threaded locking collar [STD-15] for leak-free syringes, needles, and IV lines."
+
+  # --- VOL III: ELECTRIFICATION, MARITIME, TRADE & ELECTRONICS ---
+  - term: "Ampacity"
+    defined_in: "10.1"
+    definition: "Maximum continuous electrical current (in amperes) a conductor of a given mm² cross-section [STD-27] can carry without overheating insulation."
+
+  - term: "Black-Start"
+    defined_in: "10.4"
+    definition: "Restarting a collapsed 3-phase power grid from zero voltage using an isolated hydro or biodiesel generator without external grid power."
+
+  - term: "CME"
+    defined_in: "10.4"
+    definition: "Coronal Mass Ejection: a solar plasma storm that induces quasi-DC geomagnetically induced currents (GIC) in long transmission lines, overheating transformers."
+
+  - term: "Heat Pump"
+    defined_in: "10.6"
+    definition: "A vapor-compression thermal machine using ammonia (NH3) or CO2 to move heat from outdoors into a building at efficiencies above 200%."
+
+  - term: "Catenary"
+    defined_in: "11.1"
+    definition: "Overhead tensioned messenger and contact wire system supplying traction power to 1,435 mm gauge electric trains and trams [STD-31]."
+
+  - term: "ETRTO"
+    defined_in: "11.2"
+    definition: "European Tyre and Rim Technical Organisation mm sizing standard [STD-32] (e.g., 40-622) ensuring exact bicycle tire-to-rim fit."
+
+  - term: "Vulcanization"
+    defined_in: "12.1"
+    definition: "Cross-linking natural rubber with sulfur and heat to produce durable, elastic tires, hoses, and flexible wire insulation."
+
+  - term: "Discrete Semiconductor"
+    defined_in: "13.2"
+    definition: "Individual packaged diodes, transistors, and LEDs mounted on 2.5 mm pitch boards [STD-34]—repairable at the 60k–175k population tier."
