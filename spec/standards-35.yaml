@@ -1,0 +1,262 @@
+# DRAFT (DRAFT Remains A First Try) — 35 Locked Global Compatibility Standards
+# Single Source of Truth for [STD] tags and CI consistency checks.
+# Rule: Arbitrary to physics, but breaking unilaterally isolates a region from trade and spare parts.
+
+version: "1.1"
+total_standards: 35
+
+standards:
+  # --- PART 1: FOUNDATIONAL MEASUREMENT, TIME & DOCUMENTATION ---
+  - id: "STD-01"
+    category: "measurement"
+    name: "Strict SI Units Only"
+    defined_in: "1.2"
+    spec: "Base and derived SI units exclusively: mm, m, km, g, kg, L, s, K, °C, Pa, bar, N, N·m, J, W, kW, V, A, Ω, Hz, mol/L, mg/kg. Zero imperial/customary units."
+    anti_drift: "CI linter rejects any non-SI unit string."
+
+  - id: "STD-02"
+    category: "measurement"
+    name: "Renard Preferred Numbers"
+    defined_in: "1.2"
+    spec: "R5, R10, and R20 geometric series for all hardware sizing, pipe diameters, motor ratings, and stock dimensions."
+    anti_drift: "Prevents proliferation of arbitrary intermediate part sizes."
+
+  - id: "STD-03"
+    category: "measurement"
+    name: "ISO 8601 Date & 24-Hour Time"
+    defined_in: "1.2"
+    spec: "YYYY-MM-DD dates; 24-hour HH:MM:SS clock; UTC-aligned regional time zones once radio time signals [11.5] are active."
+    anti_drift: "Eliminates DD/MM vs MM/DD ambiguity in medical, maintenance, and accounting logs."
+
+  - id: "STD-04"
+    category: "documentation"
+    name: "First-Angle Orthographic Projection"
+    defined_in: "1.3"
+    spec: "All mechanical and architectural drawings use First-Angle projection with the mandatory projection cone symbol printed in the title block."
+    anti_drift: "Prevents mirrored/inverted machined parts across independent workshops."
+
+  - id: "STD-05"
+    category: "documentation"
+    name: "Double-Entry Accounting Ledger"
+    defined_in: "1.4"
+    spec: "Standardized debit/credit ledger columns, immutable ink entries (strike-through corrections only, no erasures), and separation-of-duties sign-off."
+    anti_drift: "Enables cross-regional trade audits and anti-corruption verification."
+
+  - id: "STD-06"
+    category: "documentation"
+    name: "ISO A-Series Archival Paper"
+    defined_in: "5.4"
+    spec: "1:√2 aspect ratio (A4 = 210x297 mm, A3 = 297x420 mm, A5 = 148x210 mm) for all manuals, blueprints, and mimeograph stencils."
+    anti_drift: "Ensures 1:1 cutout templates and multi-volume bindings fit identical presses and shelving."
+
+  # --- PART 2: SHELTER, WATER & PLUMBING ---
+  - id: "STD-07"
+    category: "construction"
+    name: "100 mm Modular Building Grid"
+    defined_in: "2.4"
+    spec: "All framing spans, brick/block dimensions, door/window rough openings, and insulation panels snap to 100 mm (1M) increments."
+    anti_drift: "Allows pre-fabricated glazing, doors, and roof trusses to drop into any structure."
+
+  - id: "STD-08"
+    category: "plumbing"
+    name: "Metric Pipe Sizing (mm OD)"
+    defined_in: "2.2"
+    spec: "Pipes specified strictly by outer diameter in mm (16, 20, 25, 32, 40, 50, 63, 75, 110 mm) with matching wall-thickness pressure classes."
+    anti_drift: "Eliminates nominal-bore confusion; couplings fit regardless of pipe material."
+
+  - id: "STD-09"
+    category: "plumbing"
+    name: "Pipe Color & Tactile Texture Coding"
+    defined_in: "2.2"
+    spec: "Potable water (Blue / Smooth), Wastewater (Brown / Matte Rough), Biogas/Fuel (Yellow / Raised Dots), Steam/Hot (Red / Circumferential Rings), Industrial/Chemical (Purple / Diagonal Hatch)."
+    anti_drift: "Safe identification in low light, heavy smoke, or for color-blind technicians."
+
+  - id: "STD-10"
+    category: "plumbing"
+    name: "P-Trap & One-Way Backflow Geometry"
+    defined_in: "2.2"
+    spec: "Minimum 50 mm water seal depth on all sanitary traps; mandatory flapper-style one-way backflow preventer on main building sewer exits."
+    anti_drift: "Blocks sewer gas and prevents floodwater sewage backups."
+
+  # --- PART 3: FOOD SAFETY & COLD CHAIN ---
+  - id: "STD-11"
+    category: "food"
+    name: "Universal-Mouth Canning Jar"
+    defined_in: "3.5"
+    spec: "Single 86 mm wide-mouth thread pitch and flat-seal rim profile for all glass preservation jars."
+    anti_drift: "One gasket and lid die serves every household and regional cannery."
+
+  - id: "STD-12"
+    category: "food"
+    name: "Cold-Chain Temperature Zones"
+    defined_in: "3.5"
+    spec: "Chilled/Vaccine Zone: 2°C to 8°C (target 4°C); Frozen Storage Zone: -18°C or colder; Danger Zone: 5°C to 60°C."
+    anti_drift: "Unified thermal targets across ice houses [3.5], absorption fridges [8.3], and heat pumps [10.6]."
+
+  # --- PART 4: MEDICINE & PUBLIC HEALTH ---
+  - id: "STD-13"
+    category: "medicine"
+    name: "4-Color Medical Triage"
+    defined_in: "4.2"
+    spec: "Red (Immediate), Yellow (Delayed), Green (Minor), Black (Expectant/Deceased) with matching symbol/notch tags for tactile/low-light use."
+    anti_drift: "Zero-confusion handoff during mass-casualty disasters."
+
+  - id: "STD-14"
+    category: "medicine"
+    name: "Weight-Based Medical Dosing (mg/kg)"
+    defined_in: "4.5"
+    spec: "All pharmaceutical protocols expressed in mg per kg of patient body mass (mg/kg) with explicit maximum single and 24-hour ceilings."
+    anti_drift: "Prevents pediatric and adult overdose across varying local formulations."
+
+  - id: "STD-15"
+    category: "medicine"
+    name: "Luer-Lock Medical Hardware"
+    defined_in: "9.3"
+    spec: "6% conical taper with locking collar for all syringes, needles, IV lines, and infusion ports."
+    anti_drift: "Guarantees leak-free interchangeability between clinics and regional manufacturers."
+
+  - id: "STD-16"
+    category: "medicine"
+    name: "Autoclave Steam Sterilization Cycle"
+    defined_in: "9.3"
+    spec: "Saturated steam at 121°C, 1.0 bar gauge pressure (2.0 bar absolute), held for a minimum of 20 minutes after full chamber air-purge."
+    anti_drift: "Verified biological kill-threshold for bacterial endospores."
+
+  # --- PART 5: EARLY TRANSPORT ---
+  - id: "STD-17"
+    category: "transport"
+    name: "Right-Hand Traffic & Road Signage"
+    defined_in: "5.1"
+    spec: "Keep-right driving/riding rule; shape-coded signs (Octagon = Stop, Inverted Triangle = Yield, Triangle = Warning, Circle = Mandatory/Prohibitory)."
+    anti_drift: "Prevents head-on collisions when regional road networks connect."
+
+  - id: "STD-18"
+    category: "transport"
+    name: "Standardized Cart & Wagon Axle Track"
+    defined_in: "5.2"
+    spec: "Fixed wheel-center track widths: 800 mm (handcarts) and 1,400 mm (animal/utility wagons)."
+    anti_drift: "Wheels ride in uniform road ruts and fit standardized bridge decks and ferry ramps."
+
+  # --- PART 6 & 7: METALLURGY & PRECISION MANUFACTURING ---
+  - id: "STD-19"
+    category: "metallurgy"
+    name: "Composition-Coded Steel Alloys"
+    defined_in: "6.4"
+    spec: "4-digit numeric code stamped on bar/plate stock indicating carbon content in hundredths of a percent and primary alloying elements (expanded in [12.2])."
+    anti_drift: "Machinists and welders know exact heat-treat and weldability specs without guessing."
+
+  - id: "STD-20"
+    category: "metallurgy"
+    name: "Exact mm Non-Ferrous Sheet Stock"
+    defined_in: "6.5"
+    spec: "Copper, brass, and zinc sheet rolled to exact mm thicknesses (0.5, 0.8, 1.0, 1.5, 2.0, 3.0, 4.0, 6.0 mm)—no legacy wire/sheet gauge numbers."
+    anti_drift: "Eliminates incompatible gauge tables (SWG/AWG/BWG)."
+
+  - id: "STD-21"
+    category: "glass"
+    name: "Ground-Glass Borosilicate Labware Joints"
+    defined_in: "6.6"
+    spec: "1:10 conical taper joints in two universal sizes only: 14/23 (small bench) and 24/29 (standard synthesis)."
+    anti_drift: "Any flask, condenser, or adapter from any glassblower seals airtight without rubber stoppers."
+
+  - id: "STD-22"
+    category: "mechanical"
+    name: "ISO Metric Fasteners (Hex & Torx Only)"
+    defined_in: "7.4"
+    spec: "Coarse-pitch ISO metric threads (M3, M4, M5, M6, M8, M10, M12, M16, M20, M24). External hex heads and internal Torx (6-lobe) drives only—no slotted or Phillips."
+    anti_drift: "Eliminates cam-out, stripped heads, and redundant wrench/driver sets."
+
+  - id: "STD-23"
+    category: "mechanical"
+    name: "ISO Shaft-and-Hole Fit Classes"
+    defined_in: "7.4"
+    spec: "Hole-basis system (H7) paired with g6 (clearance/sliding), k6 (transition), and p6 (press/interference) shafts."
+    anti_drift: "Guarantees interchangeable bearings, pulleys, and gears across different machine shops."
+
+  - id: "STD-24"
+    category: "mechanical"
+    name: "Braided Graphite/Hemp Gland Packing"
+    defined_in: "7.4"
+    spec: "Square cross-section braided fiber packing in 4, 6, 8, 10, and 12 mm widths, impregnated with flake graphite and tallow/wax."
+    anti_drift: "Permanent industrial pump and valve sealing standard prior to and alongside natural rubber [12.1]."
+
+  # --- PART 8: INDUSTRIAL CHEMISTRY ---
+  - id: "STD-25"
+    category: "chemistry"
+    name: "GHS Hazard Pictograms"
+    defined_in: "8.1"
+    spec: "9 diamond-bordered pictograms (Flame, Oxidizer, Gas Cylinder, Corrosive, Skull/Toxic, Exclamation/Irritant, Health Hazard, Environment, Exploding Bomb)."
+    anti_drift: "Language-independent chemical safety labeling across all labs and warehouses."
+
+  - id: "STD-26"
+    category: "chemistry"
+    name: "Molar Concentration (mol/L) Stoichiometry"
+    defined_in: "8.1"
+    spec: "All reagent bottles labeled with chemical formula, concentration in mol/L (or mass % where standard), preparation date (ISO 8601), and GHS pictogram."
+    anti_drift: "Prevents titration and reaction-scaling errors."
+
+  # --- PART 10: 3-PHASE POWER GRIDS ---
+  - id: "STD-27"
+    category: "electrical"
+    name: "Conductor Cross-Section Sizing (mm²)"
+    defined_in: "10.1"
+    spec: "Copper/aluminum wire drawn to exact cross-sectional areas: 0.75, 1.5, 2.5, 4, 6, 10, 16, 25, 35, 50 mm²."
+    anti_drift: "Directly links wire size to ampacity and resistance without AWG conversion tables."
+
+  - id: "STD-28"
+    category: "electrical"
+    name: "Wire Color & Tactile Insulation Coding"
+    defined_in: "10.1"
+    spec: "L1 (Brown / 1 Rib), L2 (Black / 2 Ribs), L3 (Grey / 3 Ribs), Neutral (Blue / Smooth), Protective Earth PE (Green-Yellow / Braided or 4 Ribs)."
+    anti_drift: "Prevents fatal phase/earth swaps in dim substations or for color-blind electricians."
+
+  - id: "STD-29"
+    category: "electrical"
+    name: "230V/50Hz & 400V 3-Phase Grid Standard"
+    defined_in: "10.3"
+    spec: "230V RMS single-phase (L-N), 400V RMS 3-phase (L-L), 50.0 Hz nominal frequency (±0.5 Hz operating band)."
+    anti_drift: "Allows independent regional grids to synchronize and share motors/transformers."
+
+  - id: "STD-30"
+    category: "electrical"
+    name: "Universal Plugs (Type F & IEC 60309)"
+    defined_in: "10.3"
+    spec: "Type F (Schuko, 16A/230V, recessed socket, side earth clips) with printed 1:1 cutout template; IEC 60309 keyed cylindrical plugs for 3-phase industrial loads (400V Red)."
+    anti_drift: "1:1 template prevents pin-spacing drift; keyed industrial plugs prevent voltage mismatch."
+
+  # --- PART 11: MODERN TRANSPORT & MARITIME ---
+  - id: "STD-31"
+    category: "transport"
+    name: "Standard Rail Gauge (1,435 mm)"
+    defined_in: "11.1"
+    spec: "1,435 mm inside-rail-head spacing for all electrified mainline rail and urban trams."
+    anti_drift: "Enables seamless rolling-stock interchange when regional rail networks meet."
+
+  - id: "STD-32"
+    category: "transport"
+    name: "ETRTO mm Bicycle Tire & Rim Sizing"
+    defined_in: "11.2"
+    spec: "Width-BeadSeatDiameter in mm (standard utility sizes: 40-622 for 28-inch class, 50-559 for heavy utility)."
+    anti_drift: "Eliminates incompatible fractional/decimal tire sizing."
+
+  - id: "STD-33"
+    category: "logistics"
+    name: "Metric Intermodal Pallets & Containers"
+    defined_in: "11.6"
+    spec: "1,200 x 800 mm 4-way wooden pallets; metric intermodal shipping containers (6,000 x 2,400 x 2,600 mm) with standardized twist-lock corner castings."
+    anti_drift: "Seamless crane transfer between sailing cargo ships [11.4], rail flatcars [11.1], and barges [5.3]."
+
+  # --- PART 13: ELECTRONICS & COMMUNICATIONS ---
+  - id: "STD-34"
+    category: "electronics"
+    name: "DC Logic, 2.5 mm Pitch & E12/E24 Passives"
+    defined_in: "13.2"
+    spec: "5V (logic), 12V/24V/48V (industrial control) DC rails; 2.5 mm through-hole PCB grid; E12/E24 resistor and capacitor value series."
+    anti_drift: "Guarantees discrete logic boards [13.2] and Tier-2 MCUs [13.3] share sockets and spare parts."
+
+  - id: "STD-35"
+    category: "communications"
+    name: "7-Bit ASCII & Maritime Radio Frequencies"
+    defined_in: "13.1"
+    spec: "7-bit ASCII (0x00–0x7F) for all wired serial networks and terminals; dedicated AM frequencies reserved for maritime distress, UTC time ticks [11.5], and solar-storm CME alerts."
+    anti_drift: "Universal text encoding and life-safety radio interoperability across oceans."

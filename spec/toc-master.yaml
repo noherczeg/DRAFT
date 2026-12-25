@@ -1,0 +1,540 @@
+# DRAFT (DRAFT Remains A First Try) — Master Table of Contents
+# Single Source of Truth for Makefile builds and build/ci/lint_refs.py
+
+series:
+  title: "DRAFT"
+  expansion: "DRAFT Remains A First Try"
+  version: "1.1"
+  total_pages: 2500
+  diagram_ratio_target: 0.44
+  unit_system: "SI-only"
+  standards_count: 35
+
+volumes:
+  - volume: 1
+    slug: "vol1-survival"
+    title: "Local Survival, Standards & Labor Surplus"
+    gate: "Gate 1"
+    years: "0-5"
+    scope: "Strictly Local (Any Temperate Continent)"
+    target_pop: "500-2,000+"
+    page_budget: 790
+    diagram_ratio_target: 0.41
+    parts:
+      - part: 1
+        slug: "part01-standards"
+        title: "Standards, Coordination & Human-System Engineering"
+        page_budget: 130
+        subsections:
+          - id: "1.1"
+            file: "01-01-visual-dictionary-pedagogy.md"
+            title: "Universal Visual Dictionary, Core Vocabulary & Apprenticeship/Pedagogy Frameworks"
+            page_budget: 25
+            scaffolding: false
+            tier: "village"
+          - id: "1.2"
+            file: "01-02-si-units-time.md"
+            title: "Reconstructing Strict SI Units from Nature, Preferred Numbers & ISO 8601 Time"
+            page_budget: 25
+            scaffolding: false
+            tier: "village"
+          - id: "1.3"
+            file: "01-03-math-drawings-surveying.md"
+            title: "Practical Arithmetic, Geometry, First-Angle Drawings (Mandatory Projection Cone Symbol) & Land Surveying"
+            page_budget: 30
+            scaffolding: false
+            tier: "village"
+          - id: "1.4"
+            file: "01-04-bookkeeping-anti-corruption.md"
+            title: "Double-Entry Bookkeeping, Separation of Duties & Dispute-Resolution Primitives"
+            page_budget: 20
+            scaffolding: false
+            tier: "village"
+          - id: "1.5"
+            file: "01-05-sci-method-human-factors.md"
+            title: "The Scientific Method, Basic Statistics, Human Factors (Checklists, Two-Person Rules, Blameless Incident Reviews), Preventive Maintenance Calendars & Mandatory 'Why This Rule Exists' Notes"
+            page_budget: 30
+            scaffolding: false
+            tier: "village"
+
+      - part: 2
+        slug: "part02-water-shelter"
+        title: "Water, Sanitation & High-Efficiency Shelter"
+        page_budget: 170
+        subsections:
+          - id: "2.1"
+            file: "02-01-drinking-water.md"
+            title: "Drinking Water: Sand Filtration, Boiling & Solar/UV Disinfection"
+            page_budget: 25
+            scaffolding: false
+            tier: "village"
+          - id: "2.2"
+            file: "02-02-wells-plumbing-backflow.md"
+            title: "Wells (Elevated Wellheads), Gravity-Fed Plumbing (mm OD), Color/Texture Pipe Coding, P-Trap Drainage & One-Way Backflow Valves"
+            page_budget: 30
+            scaffolding: false
+            tier: "village"
+          - id: "2.3"
+            file: "02-03-sanitary-waste-biogas.md"
+            title: "Sanitary Waste: Septic Systems, Composting & Biogas Digesters"
+            page_budget: 25
+            scaffolding: false
+            tier: "village"
+          - id: "2.4"
+            file: "02-04-envelopes-seismic-fireproof.md"
+            title: "Airtight Building Envelopes (100 mm Modular Grid), Seismic Ring-Beams / Flexible Timber Framing, Non-Combustible Roofs & Ember-Screened Vents"
+            page_budget: 35
+            scaffolding: false
+            tier: "village"
+          - id: "2.5"
+            file: "02-05-siting-zoning-wildfire.md"
+            title: "100-Year Floodplain Siting, Urban/Acoustic/Industrial Zoning & Wildfire Defensible Perimeters"
+            page_budget: 25
+            scaffolding: false
+            tier: "village"
+          - id: "2.6"
+            file: "02-06-heating-glazing.md"
+            title: "High-Efficiency Heating (Rocket Mass Heaters) & Double-Pane Glazing"
+            page_budget: 30
+            scaffolding: false
+            tier: "village"
+
+      - part: 3
+        slug: "part03-agriculture-textiles"
+        title: "Continent-Agnostic Agriculture, Food Safety & Textiles"
+        page_budget: 200
+        subsections:
+          - id: "3.1"
+            file: "03-01-soil-no-till.md"
+            title: "Soil Microbiology, No-Till Farming & Crop Rotation"
+            page_budget: 30
+            scaffolding: false
+            tier: "village"
+          - id: "3.2"
+            file: "03-02-crops-polyculture-seeds.md"
+            title: "Functional Crop Matrices, Mandatory Genetic Polyculture & Distributed Regional Seed Banks"
+            page_budget: 35
+            scaffolding: false
+            tier: "village"
+          - id: "3.3"
+            file: "03-03-irrigation-swales-greenhouses.md"
+            title: "Drip Irrigation, Water Catchment, Swales & Keyline Groundwater Recharge, Irrigation Drainage-Flushing Rules (Anti-Salinization) & Passive Greenhouses"
+            page_budget: 35
+            scaffolding: false
+            tier: "village"
+          - id: "3.4"
+            file: "03-04-livestock-quarantine-vet.md"
+            title: "Animal Husbandry, Selective Breeding, Strict Livestock Trade Quarantine & Veterinary Basics"
+            page_budget: 35
+            scaffolding: false
+            tier: "village"
+          - id: "3.5"
+            file: "03-05-food-safety-ice-houses.md"
+            title: "Food Safety (HACCP), Fermentation, Drying, Universal-Mouth Canning, Ice Houses & Cold-Chain Zones"
+            page_budget: 35
+            scaffolding: false
+            tier: "village"
+          - id: "3.6"
+            file: "03-06-textiles-looms-footwear.md"
+            title: "Textiles & Footwear: Fiber Processing (Wool/Flax/Hemp), Looms, Cold-Weather Clothing & Leather/Bootmaking Basics"
+            page_budget: 30
+            scaffolding: false
+            tier: "village"
+
+      - part: 4
+        slug: "part04-medicine-public-health"
+        title: "Pragmatic Medicine & Public Health"
+        page_budget: 180
+        subsections:
+          - id: "4.1"
+            file: "04-01-anatomy-germ-theory.md"
+            title: "Human Anatomy, Physiology & Germ Theory"
+            page_budget: 35
+            scaffolding: false
+            tier: "village"
+          - id: "4.2"
+            file: "04-02-ort-triage-cpr.md"
+            title: "Oral Rehydration Therapy (ORT), 4-Color Triage & Modern CPR/Trauma Care"
+            page_budget: 35
+            scaffolding: false
+            tier: "village"
+          - id: "4.3"
+            file: "04-03-antisepsis-wounds.md"
+            title: "Antisepsis, Sterilization & Wound Management"
+            page_budget: 30
+            scaffolding: false
+            tier: "village"
+          - id: "4.4"
+            file: "04-04-ortho-ob-dental.md"
+            title: "Orthopedics, Obstetrics, Childcare & Basic Dentistry"
+            page_budget: 45
+            scaffolding: false
+            tier: "village"
+          - id: "4.5"
+            file: "04-05-dosing-quarantine-risk-comm.md"
+            title: "Universally Synthesizable Basics, mg/kg Dosing, Quarantine & Crisis/Risk Communication (Cognitive Biases)"
+            page_budget: 35
+            scaffolding: false
+            tier: "village"
+
+      - part: 5
+        slug: "part05-transport-print"
+        title: "Early Transport, Security & Decentralized Print"
+        page_budget: 110
+        subsections:
+          - id: "5.1"
+            file: "05-01-roads-bridges.md"
+            title: "Graded Roads, Right-Hand Traffic & Bridge Basics"
+            page_budget: 25
+            scaffolding: false
+            tier: "village"
+          - id: "5.2"
+            file: "05-02-handcarts-harnesses.md"
+            title: "High-Efficiency Handcarts, Standardized Axle Tracks & Animal Traction Harnesses"
+            page_budget: 25
+            scaffolding: false
+            tier: "village"
+          - id: "5.3"
+            file: "05-03-barges-reserves-watch.md"
+            title: "River Barges, Flatboats, Canal Locks & Hardened Storage (Mandatory 18-Month Grain & Seed Reserves Above Floodplain) / Local Watch Basics"
+            page_budget: 30
+            scaffolding: false
+            tier: "village"
+          - id: "5.4"
+            file: "05-04-paper-mimeograph-reprint.md"
+            title: "ISO A-Series Archival Papermaking, Carbon Inks, Stencil Duplicators (Mimeograph), Screen Printing & 10-Year Working-Copy Reprint Protocol"
+            page_budget: 30
+            scaffolding: false
+            tier: "village"
+
+  - volume: 2
+    slug: "vol2-precision"
+    title: "Precision, Chemistry & Regional Scale"
+    gate: "Gates 2-3"
+    years: "5-25"
+    scope: "Strictly Local"
+    target_pop: "10,000-25,000+"
+    page_budget: 830
+    diagram_ratio_target: 0.44
+    parts:
+      - part: 6
+        slug: "part06-metallurgy-glass"
+        title: "Local Metallurgy, Ceramics & Optical Glass"
+        page_budget: 220
+        subsections:
+          - id: "6.1"
+            file: "06-01-ores-clay-coal.md"
+            title: "Visual Field Guide to Ores, Limestone, Clay & Coal"
+            page_budget: 35
+            scaffolding: false
+            tier: "regional"
+          - id: "6.2"
+            file: "06-02-charcoal-coppicing-mines.md"
+            title: "Clean Charcoal, Mandatory Coppicing & Timber-Replanting Ratios, Coking, Safe Mine Ventilation & Limestone Settling Ponds (Mine Runoff Neutralization)"
+            page_budget: 35
+            scaffolding: false
+            tier: "regional"
+          - id: "6.3"
+            file: "06-03-refractories-seismic-concrete.md"
+            title: "Refractory Bricks, Kilns, Portland Cement & Seismic-Grade Reinforced Concrete"
+            page_budget: 35
+            scaffolding: false
+            tier: "regional"
+          - id: "6.4"
+            file: "06-04-mini-blast-furnace-steel.md"
+            title: "Mini-Blast Furnaces (Brick + Water Bellows), Cast Iron & Plain Carbon Steel (Composition Codes, Heat-Treating & Enamel Coatings)"
+            page_budget: 45
+            scaffolding: false
+            tier: "regional"
+          - id: "6.5"
+            file: "06-05-copper-brass-joining.md"
+            title: "Non-Ferrous Basics: Copper, Zinc/Brass (Exact mm Sheet Stock) & Welded/Mechanical Joining"
+            page_budget: 35
+            scaffolding: false
+            tier: "regional"
+          - id: "6.6"
+            file: "06-06-glass-borosilicate-optics.md"
+            title: "Flat Window Glass, Standardized Ground-Glass Borosilicate Labware & Optical Lens Grinding"
+            page_budget: 35
+            scaffolding: false
+            tier: "regional"
+
+      - part: 7
+        slug: "part07-manufacturing-standards"
+        title: "Precision Manufacturing & Mechanical Standards"
+        page_budget: 240
+        subsections:
+          - id: "7.1"
+            file: "07-01-direct-drive-bootstrap.md"
+            title: "Single Direct-Drive Waterwheel/Windmill Bootstrap"
+            page_budget: 15
+            scaffolding: true
+            tier: "regional"
+          - id: "7.2"
+            file: "07-02-si-metrology.md"
+            title: "Strict SI Metrology: Surface Plates, Calipers, Micrometers & Gauge Blocks"
+            page_budget: 40
+            scaffolding: false
+            tier: "regional"
+          - id: "7.3"
+            file: "07-03-lathe-milling-bootstrap.md"
+            title: "1st-Gen Crude Lathe -> Precision Screw-Cutting Metal Lathe & Milling Machine"
+            page_budget: 60
+            scaffolding: true
+            tier: "regional"
+          - id: "7.4"
+            file: "07-04-fasteners-bearings-packing.md"
+            title: "ISO Metric Fasteners (Hex/Torx Only), Fit Classes, Bearings, Braided Graphite/Hemp Gland Packing & Lubricants"
+            page_budget: 45
+            scaffolding: false
+            tier: "regional"
+          - id: "7.5"
+            file: "07-05-arc-mig-tig-welding.md"
+            title: "Electric Arc, MIG & TIG Welding Basics"
+            page_budget: 45
+            scaffolding: false
+            tier: "regional"
+          - id: "7.6"
+            file: "07-06-sqc-maintenance-logs.md"
+            title: "Statistical Quality Control, Interchangeable Parts & Scheduled Maintenance Downtime Logs"
+            page_budget: 35
+            scaffolding: false
+            tier: "regional"
+
+      - part: 8
+        slug: "part08-chemistry-polymers"
+        title: "Foundational Industrial Chemistry & Polymers"
+        page_budget: 210
+        subsections:
+          - id: "8.1"
+            file: "08-01-labware-ghs-stoichiometry.md"
+            title: "Lab Glassware, Precision Balances, GHS Hazard Pictograms & mol/L Stoichiometry"
+            page_budget: 30
+            scaffolding: false
+            tier: "regional"
+          - id: "8.2"
+            file: "08-02-big-four-effluent.md"
+            title: "The Big Four (Sulfuric Acid, Soda Ash, Nitric Acid, On-Site Liquid Bleach — No Pressurized Cl2) & Acidic Effluent Neutralization Ponds"
+            page_budget: 45
+            scaffolding: false
+            tier: "regional"
+          - id: "8.3"
+            file: "08-03-haber-bosch-absorption-cooling.md"
+            title: "Haber-Bosch Ammonia Synthesis, Industrial Fertilizers & Heat-Driven Ammonia Absorption Refrigerators (Zero-Electricity Cooling)"
+            page_budget: 45
+            scaffolding: false
+            tier: "regional"
+          - id: "8.4"
+            file: "08-04-soaps-tanning-adhesives.md"
+            title: "Soaps, Detergents, Tanning & Industrial Adhesives"
+            page_budget: 30
+            scaffolding: false
+            tier: "regional"
+          - id: "8.5"
+            file: "08-05-quicklime-anfo-lockouts.md"
+            title: "Non-Explosive Rock-Splitting (Expanding Quicklime Cartridges + Steel Wedges) -> ANFO Mining Explosives & Dual-Use Precursor Lockout Protocols"
+            page_budget: 35
+            scaffolding: false
+            tier: "regional"
+          - id: "8.6"
+            file: "08-06-phenolic-resins-bakelite.md"
+            title: "Phenolic Resins (Bakelite) for Electrical Insulation & Molded Parts"
+            page_budget: 25
+            scaffolding: false
+            tier: "regional"
+
+      - part: 9
+        slug: "part09-clinical-medicine"
+        title: "Clinical Medicine & Microbiology"
+        page_budget: 160
+        subsections:
+          - id: "9.1"
+            file: "09-01-anesthesia-auditing.md"
+            title: "Safe Anesthesia (Ether & Nitrous Oxide) & Controlled-Substance Auditing"
+            page_budget: 35
+            scaffolding: false
+            tier: "regional"
+          - id: "9.2"
+            file: "09-02-microbiology-penicillin.md"
+            title: "Microbiology: Culturing, Isolating & Testing Penicillin"
+            page_budget: 45
+            scaffolding: false
+            tier: "regional"
+          - id: "9.3"
+            file: "09-03-vaccines-cold-chain-autoclave.md"
+            title: "Vaccine Production, Attenuation, Luer-Lock Hardware, Absorption-Cooled Cold-Chain Protocols [8.3] & Autoclave Standards (121 C / 1 bar / 20 min)"
+            page_budget: 45
+            scaffolding: false
+            tier: "regional"
+          - id: "9.4"
+            file: "09-04-essential-synthetics.md"
+            title: "Essential Synthetics: Aspirin, Acetaminophen & Local Anesthetics"
+            page_budget: 35
+            scaffolding: false
+            tier: "regional"
+
+  - volume: 3
+    slug: "vol3-electrification"
+    title: "Electrification, Maritime Trade & The Silicon Ceiling"
+    gate: "Gates 4-5"
+    years: "25-75"
+    scope: "Maritime Trade Unlocked"
+    target_pop: "60,000-175,000+ (Local) / 1M+ (Tier-2 Silicon)"
+    page_budget: 880
+    diagram_ratio_target: 0.45
+    parts:
+      - part: 10
+        slug: "part10-power-grids"
+        title: "3-Phase Power Grids & Thermal Comfort"
+        page_budget: 265
+        subsections:
+          - id: "10.1"
+            file: "10-01-electromagnets-wire-feeders.md"
+            title: "Wound-Field Electromagnets, mm2 Wire Drawing, Color/Texture Insulation, Theft-Hardened Routing & Buried Short-Run Substation Feeders"
+            page_budget: 40
+            scaffolding: false
+            tier: "local-regional"
+          - id: "10.2"
+            file: "10-02-turbines-anti-drought-mix.md"
+            title: "Stationary Steam, Hydro & Wind Turbines (Boiler Safety, Metallurgy & Anti-Drought Generation Mix — Never 100% Hydro)"
+            page_budget: 45
+            scaffolding: false
+            tier: "local-regional"
+          - id: "10.3"
+            file: "10-03-generators-breakers-plugs.md"
+            title: "230V/50Hz (400V 3-Phase) Generators, Transformers, Circuit Breakers & Universal Plugs (Type F 1:1 Cutout Templates / IEC 60309)"
+            page_budget: 45
+            scaffolding: false
+            tier: "local-regional"
+          - id: "10.4"
+            file: "10-04-black-start-cme.md"
+            title: "Grid Black-Start Protocol (Isolated Hydro/Biodiesel Reboot Generator) & Geomagnetic Storm (CME) Protection (Neutral-Ground Disconnects + Dry-Stored Spare Coils)"
+            page_budget: 25
+            scaffolding: false
+            tier: "local-regional"
+          - id: "10.5"
+            file: "10-05-ac-induction-motors.md"
+            title: "AC Induction Motors & Variable-Speed Control"
+            page_budget: 40
+            scaffolding: false
+            tier: "local-regional"
+          - id: "10.6"
+            file: "10-06-heat-pumps-seismic-joints.md"
+            title: "Indirect Ammonia (NH3) & CO2 Vapor-Compression Heat Pumps, Cold Storage & Flexible Braided/Looped Seismic Pipe Joints"
+            page_budget: 40
+            scaffolding: false
+            tier: "local-regional"
+          - id: "10.7"
+            file: "10-07-cooking-storage-incandescent.md"
+            title: "Induction/Electric Cooking, Stationary Storage (Lead-Acid/Nickel-Iron) & Incandescent Lighting"
+            page_budget: 30
+            scaffolding: true
+            tier: "local-regional"
+
+      - part: 11
+        slug: "part11-transport-maritime"
+        title: "Modern Transport & Maritime Trade"
+        page_budget: 230
+        subsections:
+          - id: "11.1"
+            file: "11-01-electrified-rail-trams.md"
+            title: "Electrified Rail (1,435 mm Gauge), Overhead Catenary & Urban Trams"
+            page_budget: 45
+            scaffolding: false
+            tier: "local-regional"
+          - id: "11.2"
+            file: "11-02-bicycles-light-utility.md"
+            title: "Modern Bicycle Geometry (ETRTO mm Sizing), Multi-Speed Gearing & Light Utility Vehicles"
+            page_budget: 35
+            scaffolding: false
+            tier: "local-regional"
+          - id: "11.3"
+            file: "11-03-biodiesel-heavy-diesel.md"
+            title: "Vegetable Oil Processing, Biodiesel & Heavy Diesel Engines (Tractors & Harbors)"
+            page_budget: 40
+            scaffolding: false
+            tier: "local-regional"
+          - id: "11.4"
+            file: "11-04-sailing-cargo-ships.md"
+            title: "Ocean-Going Sailing Cargo Ships (Fore-and-Aft Rigs & Auxiliary Biodiesel)"
+            page_budget: 45
+            scaffolding: false
+            tier: "local-regional"
+          - id: "11.5"
+            file: "11-05-wind-charts-radio-celestial-nav.md"
+            title: "Global Wind/Current Charts, Maritime Lights & Radio-Assisted Celestial Navigation (AM Time Signals + Sextants)"
+            page_budget: 35
+            scaffolding: false
+            tier: "local-regional"
+          - id: "11.6"
+            file: "11-06-containers-pallets-ports.md"
+            title: "Metric Intermodal Containers, 1200x800 mm Pallets & Port Logistics"
+            page_budget: 30
+            scaffolding: false
+            tier: "local-regional"
+
+      - part: 12
+        slug: "part12-trade-materials"
+        title: "Trade-Unlocked Material Upgrades"
+        page_budget: 130
+        subsections:
+          - id: "12.1"
+            file: "12-01-natural-rubber-vulcanization.md"
+            title: "Tropical Natural Rubber: Vulcanization, Radial Tires, Hoses & Flexible Insulation"
+            page_budget: 40
+            scaffolding: false
+            tier: "local-regional"
+          - id: "12.2"
+            file: "12-02-alloying-metals-stainless.md"
+            title: "Alloying Metals (Chromium, Nickel, Tungsten): Composition-Coded Stainless & High-Speed Tooling"
+            page_budget: 35
+            scaffolding: false
+            tier: "local-regional"
+          - id: "12.3"
+            file: "12-03-tin-electronics-soldering.md"
+            title: "Tin & Standardized Low-Temperature Electronics Soldering"
+            page_budget: 30
+            scaffolding: false
+            tier: "local-regional"
+          - id: "12.4"
+            file: "12-04-trade-botanicals-antimalarials.md"
+            title: "High-Leverage Trade Botanicals & Antimalarials"
+            page_budget: 25
+            scaffolding: false
+            tier: "local-regional"
+
+      - part: 13
+        slug: "part13-electronics-science"
+        title: "Solid-State Electronics, Radio & The Scientific Handoff"
+        page_budget: 255
+        subsections:
+          - id: "13.1"
+            file: "13-01-telephony-radio-cme-alerts.md"
+            title: "Voice Telephony, AM/FM Radio Transceivers (Maritime Time & Distress Frequencies) & Solar-Storm Early Warning (AM Static & Low-Latitude Aurora Alerts)"
+            page_budget: 45
+            scaffolding: false
+            tier: "local-regional"
+          - id: "13.2"
+            file: "13-02-local-discrete-semiconductors.md"
+            title: "Local Regional Baseline (60k-175k Pop): Purifying Silicon, Discrete Diodes, Transistors, Relays, LEDs, E12/E24 Components & Analog/Digital Logic Boards"
+            page_budget: 60
+            scaffolding: false
+            tier: "local-regional"
+          - id: "13.3"
+            file: "13-03-multi-region-microcontrollers.md"
+            title: "Multi-Region Trade Tier (1M+ Pop): Monolithic 1970s/80s-Tier Microcontrollers (5V-48V DC, 2.5 mm Pitch, ASCII), Industrial Automation & Wired Local Networks"
+            page_budget: 50
+            scaffolding: false
+            tier: "multi-region-trade"
+          - id: "13.4"
+            file: "13-04-mathematical-toolkit.md"
+            title: "The Mathematical Toolkit: Calculus, Differential Equations & Linear Algebra"
+            page_budget: 50
+            scaffolding: false
+            tier: "local-regional"
+          - id: "13.5"
+            file: "13-05-physics-chemistry-reference.md"
+            title: "Core Physics & Chemistry Reference: Thermodynamics, Maxwell's Equations & The Periodic Table"
+            page_budget: 50
+            scaffolding: false
+            tier: "local-regional"

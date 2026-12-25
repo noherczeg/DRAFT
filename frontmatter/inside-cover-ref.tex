@@ -1,0 +1,241 @@
+\documentclass[a4paper,9pt]{article}
+
+% --- PAGE GEOMETRY (Strict 1-Page A4, 10 mm margins) ---
+\usepackage[a4paper, margin=10mm]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multicol}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+% --- COLOR PALETTE (Print-safe CMYK-friendly) ---
+\definecolor{draftdark}{HTML}{1A1A1A}
+\definecolor{factred}{HTML}{B71C1C}
+\definecolor{stdblue}{HTML}{0D47A1}
+\definecolor{methodgreen}{HTML}{1B5E20}
+\definecolor{scaffamber}{HTML}{E65100}
+\definecolor{ghsred}{HTML}{D32F2F}
+\definecolor{wirebrown}{HTML}{6D4C41}
+\definecolor{wiregrey}{HTML}{757575}
+\definecolor{pipepurple}{HTML}{6A1B9A}
+\definecolor{pipeyellow}{HTML}{FBC02D}
+\definecolor{pegreen}{HTML}{2E7D32}
+
+% --- COMPACT TAG MACRO ---
+\newcommand{\tagbox}[2]{%
+  \colorbox{#1}{\textcolor{white}{\textbf{\scriptsize\texttt{#2}}}}%
+}
+
+% --- GHS DIAMOND MACRO (TikZ) ---
+\newcommand{\ghsdiamond}[2]{%
+  \begin{minipage}[t]{0.102\textwidth}
+    \centering
+    \begin{tikzpicture}[scale=0.58]
+      \draw[ghsred, line width=1.6pt, fill=white]
+        (0,0.85) -- (0.85,0) -- (0,-0.85) -- (-0.85,0) -- cycle;
+      \node[align=center, font=\bfseries\tiny] at (0,0) {#1};
+    \end{tikzpicture}\\[-1pt]
+    {\scriptsize\textbf{#2}}
+  \end{minipage}%
+}
+
+\begin{document}
+\sffamily\footnotesize
+
+% =========================================================================
+% HEADER BANNER
+% =========================================================================
+\noindent
+\colorbox{draftdark}{%
+  \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+    \color{white}%
+    \vspace{2pt}
+    \textbf{\Large DRAFT v1.1 — MASTER VISUAL REFERENCE}
+    \hfill
+    \textbf{\small DRAFT Remains A First Try} \quad|\quad \texttt{STRICT SI ONLY · ALL VOLUMES}
+    \vspace{2pt}
+  }%
+}
+
+\vspace{4pt}
+
+% =========================================================================
+% SECTION 1: EPISTEMOLOGICAL & STRUCTURAL KEY
+% =========================================================================
+\textbf{\small 1. EPISTEMOLOGICAL \& STRUCTURAL TAGS} \hrulefill
+\vspace{2pt}
+
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+  \tagbox{factred}{[FACT]} & \textbf{Empirical Law / Hard Limit:} Math, physics, stoichiometry, pathogen kill-thresholds. \textbf{Non-negotiable.} Never localize. \\
+  \tagbox{stdblue}{[STD]} & \textbf{Shared Trade Standard:} Arbitrary to nature, locked for cross-regional compatibility. Change only by regional consensus. \\
+  \tagbox{methodgreen}{[METHOD]} & \textbf{Provisional Recipe:} Best v1.1 temperate-zone workaround. Test better local methods via \texttt{[1.5]} and publish \texttt{v1.2}. \\
+  \tagbox{scaffamber}{[SCAFFOLDING]} & \textbf{Temporary Bootstrap Only} (\texttt{7.1}, \texttt{7.3}, \texttt{10.7}): Build minimum viable version, clear next gate, do not scale. \\
+  \texttt{[X.X]} & \textbf{Section Pointer:} Cross-reference to Part \texttt{X}, Subsection \texttt{X}. Master TOC is triplicated in every volume. \\
+\end{tabularx}
+
+\vspace{5pt}
+
+% =========================================================================
+% SECTION 2 & 3: STRICT SI UNITS + PREFERRED NUMBERS / PROJECTION
+% =========================================================================
+\noindent
+\begin{minipage}[t]{0.52\textwidth}
+  \textbf{\small 2. STRICT SI UNITS \& PREFIXES \texttt{[STD-01]}} \hrulefill
+  \vspace{2pt}
+
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabularx}{\linewidth}{@{}l l X@{}}
+    \toprule
+    \textbf{Quantity} & \textbf{Unit} & \textbf{Note / Threshold} \\
+    \midrule
+    Length & \texttt{mm, m, km} & 100 mm building grid \texttt{[STD-07]} \\
+    Mass & \texttt{mg, g, kg} & Medical dosing: \texttt{mg/kg} \texttt{[STD-14]} \\
+    Volume & \texttt{mL, L, m$^3$} & $1\text{ L} = 1\text{ dm}^3 = 1\text{ kg H}_2\text{O}$ \\
+    Temp & \texttt{°C, K} & $0^\circ\text{C} = 273.15\text{ K}$ \\
+    Pressure & \texttt{Pa, bar} & $1\text{ bar} = 100\text{ kPa} \approx 1\text{ atm}$ \\
+    Force/Trq & \texttt{N, N·m} & $1\text{ kg} \approx 9.81\text{ N}$ \\
+    Power & \texttt{W, kW} & $P = V \times I$ (DC) \\
+    Conc. & \texttt{mol/L} & Molar stoichiometry \texttt{[STD-26]} \\
+    \bottomrule
+  \end{tabularx}
+  \vspace{2pt}
+  \scriptsize\textbf{Prefixes:} \texttt{G} ($10^9$) · \texttt{M} ($10^6$) · \texttt{k} ($10^3$) · \texttt{m} ($10^{-3}$) · \texttt{µ} ($10^{-6}$) · \texttt{n} ($10^{-9}$)
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.45\textwidth}
+  \textbf{\small 3. PREFERRED NUMBERS \& DRAWINGS} \hrulefill
+  \vspace{2pt}
+
+  \textbf{Renard Series \texttt{[STD-02]}} (multiply/divide by $10^n$):\\
+  \texttt{R5 :} 1.0 · 1.6 · 2.5 · 4.0 · 6.3 · 10\\
+  \texttt{R10:} 1.0 · 1.25 · 1.6 · 2.0 · 2.5 · 3.15 · 4.0 · 5.0 · 6.3 · 8.0 · 10
+
+  \vspace{4pt}
+  \textbf{ISO 8601 Time \texttt{[STD-03]}:} \texttt{YYYY-MM-DD HH:MM:SS} (24h)
+
+  \vspace{4pt}
+  \textbf{First-Angle Projection \texttt{[STD-04]}} (Mandatory on all CAD):
+  \vspace{2pt}
+  \begin{center}
+    \begin{tikzpicture}[scale=0.65]
+      % Truncated cone (side view on left)
+      \draw[thick] (0,0.25) -- (1.2,0.5) -- (1.2,-0.5) -- (0,-0.25) -- cycle;
+      \draw[dashed, thin] (-0.3,0) -- (1.5,0);
+      % Concentric circles (end view on right)
+      \draw[thick] (2.4,0) circle (0.5);
+      \draw[thick] (2.4,0) circle (0.25);
+      \draw[dashed, thin] (1.7,0) -- (3.1,0);
+      \draw[dashed, thin] (2.4,-0.7) -- (2.4,0.7);
+      \node[right, font=\scriptsize, align=left] at (3.2,0) {Left view sits\\on the RIGHT};
+    \end{tikzpicture}
+  \end{center}
+\end{minipage}
+
+\vspace{6pt}
+
+% =========================================================================
+% SECTION 4 & 5: PIPE CODING + WIRE CODING
+% =========================================================================
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \textbf{\small 4. PIPE COLOR \& TACTILE CODING \texttt{[STD-09]}} \hrulefill
+  \vspace{2pt}
+
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabularx}{\linewidth}{@{}l l X@{}}
+    \toprule
+    \textbf{Fluid} & \textbf{Color} & \textbf{Tactile Texture} \\
+    \midrule
+    Potable Water & \colorbox{stdblue}{\color{white}\textbf{Blue}} & Smooth \\
+    Wastewater & \colorbox{wirebrown}{\color{white}\textbf{Brown}} & Matte Rough \\
+    Biogas / Fuel & \colorbox{pipeyellow}{\textbf{Yellow}} & Raised Dots \\
+    Steam / Hot & \colorbox{factred}{\color{white}\textbf{Red}} & Circumferential Rings \\
+    Chem / Ind. & \colorbox{pipepurple}{\color{white}\textbf{Purple}} & Diagonal Hatch \\
+    \bottomrule
+  \end{tabularx}
+  \scriptsize\textit{Sizing \texttt{[STD-08]}:} Exact mm OD (16, 20, 25, 32, 40, 50, 63, 75, 110 mm).
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+  \textbf{\small 5. WIRE COLOR \& TACTILE CODING \texttt{[STD-28]}} \hrulefill
+  \vspace{2pt}
+
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabularx}{\linewidth}{@{}l l X@{}}
+    \toprule
+    \textbf{Conductor} & \textbf{Color} & \textbf{Tactile Texture} \\
+    \midrule
+    Phase L1 & \colorbox{wirebrown}{\color{white}\textbf{Brown}} & 1 Longitudinal Rib \\
+    Phase L2 & \colorbox{draftdark}{\color{white}\textbf{Black}} & 2 Longitudinal Ribs \\
+    Phase L3 & \colorbox{wiregrey}{\color{white}\textbf{Grey}} & 3 Longitudinal Ribs \\
+    Neutral (N) & \colorbox{stdblue}{\color{white}\textbf{Blue}} & Smooth \\
+    Earth (PE) & \colorbox{pegreen}{\color{white}\textbf{Grn-Yel}} & Braided / 4 Ribs \\
+    \bottomrule
+  \end{tabularx}
+  \scriptsize\textit{Grid \texttt{[STD-29]}:} 230V 1-Ph / 400V 3-Ph, 50.0 Hz · Wire in \texttt{mm$^2$} \texttt{[STD-27]}.
+\end{minipage}
+
+\vspace{6pt}
+
+% =========================================================================
+% SECTION 6: GHS HAZARD PICTOGRAMS
+% =========================================================================
+\textbf{\small 6. GHS HAZARD PICTOGRAMS \texttt{[STD-25]}} \hrulefill
+\vspace{4pt}
+
+\noindent
+\ghsdiamond{FLAME}{Flammable}\hfill
+\ghsdiamond{O$_2$}{Oxidizer}\hfill
+\ghsdiamond{CYL}{Gas Press.}\hfill
+\ghsdiamond{ACID}{Corrosive}\hfill
+\ghsdiamond{SKULL}{Acute Toxic}\hfill
+\ghsdiamond{!}{Irritant}\hfill
+\ghsdiamond{CHEST}{Health Haz.}\hfill
+\ghsdiamond{FISH}{Env. Toxic}\hfill
+\ghsdiamond{BOMB}{Explosive}
+
+\vspace{6pt}
+
+% =========================================================================
+% SECTION 7: LIFE-SAFETY THRESHOLDS & 1:1 CALIBRATION BAR
+% =========================================================================
+\textbf{\small 7. CRITICAL THRESHOLDS \& 1:1 PRINT CALIBRATION BAR} \hrulefill
+\vspace{3pt}
+
+\noindent
+\begin{minipage}[c]{0.58\textwidth}
+  \scriptsize
+  \textbf{Autoclave Sterilization \texttt{[STD-16]}:} \texttt{121°C · 1.0 bar gauge · 20 min} (after air purge).\\
+  \textbf{Cold-Chain Zones \texttt{[STD-12]}:} Vaccine/Chilled \texttt{2–8°C} (target 4°C) · Frozen \texttt{$\le$-18°C}.\\
+  \textbf{4-Color Triage \texttt{[STD-13]}:} \textbf{Red} (Immediate) · \textbf{Yellow} (Delayed) · \textbf{Green} (Minor) · \textbf{Black} (Expectant).\\
+  \textbf{Fasteners \texttt{[STD-22]}:} ISO Metric Coarse (M3–M24), \textbf{Hex \& Torx only}.
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.40\textwidth}
+  \centering
+  \textbf{\scriptsize 1:1 SCALE CHECK — MUST MEASURE EXACTLY 50 mm}\\[2pt]
+  \begin{tikzpicture}
+    % Exact 50 mm bar
+    \draw[thick] (0,0) -- (50mm,0);
+    \foreach \x in {0,1,...,50} {
+      \draw[thin] (\x mm, 0) -- (\x mm, 1.5mm);
+    }
+    \foreach \x in {0,5,...,50} {
+      \draw[semithick] (\x mm, 0) -- (\x mm, 3mm);
+    }
+    \foreach \x in {0,10,...,50} {
+      \draw[thick] (\x mm, 0) -- (\x mm, 4.5mm);
+      \node[above, font=\tiny\texttt] at (\x mm, 4.5mm) {\x};
+    }
+    \node[right, font=\tiny\texttt] at (50mm, 2mm) {mm};
+  \end{tikzpicture}
+\end{minipage}
+
+\end{document}
