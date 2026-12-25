@@ -36,7 +36,7 @@ Use these categories for all village signs:
 | Information | White field, square, line icon | Read for context |
 
 [STD-09] Distinguish potable water, wastewater, fuel, steam, and chemical pipes.
-Use Blue/Smooth, Brown/Matte Rough, Yellow/Raised Dots, Red/Circumferential Rings, and Purple/Diagonal Hatch.
+Use the pipe codes in [2.2]; keep the color and texture samples in the public reference board.
 
 ```diagram-spec
 id: fig-1-1-01
@@ -66,7 +66,7 @@ Define a term only once.
 Link later uses to that definition.
 
 [METHOD] Print a term card with four fields: term, spoken explanation, drawing, and required action.
-Approve new terms through a two-person workshop review under [1.5].
+Approve new terms through a two-person workshop review.
 
 Use these first-use conventions:
 
@@ -119,14 +119,16 @@ Never allow one person to teach and certify the same work.
 5. Let the learner perform under supervision.
 6. Compare the result to the drawing.
 7. Record the pass or failure.
-8. Log the lesson under [1.5].
+8. Log the lesson in the workshop record.
 
 > **Why This Rule Exists:** Separate demonstration, performance, and certification prevents hidden skill loss.
 
 ## Communication Checks
 
-[FACT] Two independent confirmations reduce interpretation errors.
-<!-- source: Primary Reference: Human factors practice summarized in [1.5] -->
+[METHOD] Reserve independent two-person checks for high-consequence steps.
+Have the second person read or derive the value before seeing the first person's result.
+Avoid routine checks that create fatigue and rubber-stamp behavior.
+(Swain & Guttmann, 1983; ISMP Canada, 2005; ISMP, 2015.)
 
 Use a closed-loop phrase:
 
@@ -155,6 +157,8 @@ labels_exact:
 ```
 
 # Preventive Maintenance & Failure Modes
+
+> **Why This Rule Exists:** Visible signs and signed records prevent skill, inspection, and hazard information from disappearing as workers rotate.
 
 | Component / Step | Interval | Failure Symptom | Corrective Action |
 |---|---|---|---|

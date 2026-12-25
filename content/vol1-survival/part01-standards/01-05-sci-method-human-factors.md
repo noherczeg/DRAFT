@@ -1,6 +1,6 @@
 ---
 id: "1.5"
-title: "Scientific Method, Human Factors & Preventive Maintenance"
+title: "The Scientific Method, Basic Statistics, Human Factors (Checklists, Two-Person Rules, Blameless Incident Reviews), Preventive Maintenance Calendars & Mandatory 'Why This Rule Exists' Notes"
 volume: 1
 part: 1
 version: "1.1"
@@ -34,8 +34,9 @@ Test sequence:
 7. Repeat with an independent operator.
 8. Publish the update or reject the change.
 
-[FACT] A local method can change without changing a `[FACT]` or `[STD]`.
-<!-- source: Primary Reference: The Three Tiers in the project preface -->
+[METHOD] Compare local process changes against a recorded baseline.
+Hold empirical limits and locked compatibility specifications fixed.
+Record results before adopting a changed method (Box, Hunter, & Hunter, 2005; Shewhart, 1939).
 
 Use this rule to improve furnaces, soil practice, water filters, and shop layouts.
 Never localize thermodynamics, stoichiometry, toxicity, or lethal limits.
@@ -70,6 +71,8 @@ Place controls so one wrong direction cannot hide.
 [METHOD] Apply a two-person rule to isolation, hazardous dosing, pressure release, and trade-critical dimensions.
 One person acts.
 The second person verifies the actual state.
+
+> **Why This Rule Exists:** Independent verification catches uncontrolled isolation, dosing, pressure, or dimensional errors before release.
 
 Use closed-loop communication:
 

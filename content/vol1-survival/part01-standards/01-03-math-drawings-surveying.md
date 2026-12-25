@@ -1,6 +1,6 @@
 ---
 id: "1.3"
-title: "Practical Arithmetic, Geometry, First-Angle Drawings & Land Surveying"
+title: "Practical Arithmetic, Geometry, First-Angle Drawings (Mandatory Projection Cone Symbol) & Land Surveying"
 volume: 1
 part: 1
 version: "1.1"
@@ -70,8 +70,8 @@ Worked checks:
 * Round only at the final result.
 * Retain enough significant digits for inspection.
 
-[METHOD] Use the 100 mm grid for village buildings.
-Apply [STD-07] for framing, openings, panels, and roof spans.
+[METHOD] Use the 100 mm modular grid for village buildings.
+Apply [STD-07] only after the 100 mm (1M) grid is adopted in [2.4].
 
 ## Surveying
 
@@ -113,7 +113,7 @@ labels_exact:
 ## Site Checks
 
 Check slope, drainage, property boundaries, and flood risk before cutting foundations.
-Apply [2.5] for floodplain, zoning, and wildfire siting.
+Use the separate floodplain and zoning guidance in [2.5] before site approval.
 
 [METHOD] Survey a simple site twice.
 First lay out by taped distances.
@@ -125,6 +125,7 @@ Stop when the methods disagree.
 ## Scale and Paper
 
 [STD-06] Use ISO A-series archival paper.
+Preserve the 1:√2 aspect ratio.
 Keep A4 at 210x297 mm, A3 at 297x420 mm, and A5 at 148x210 mm.
 
 Draw cutout templates at true 1:1 only when intended.
@@ -150,6 +151,8 @@ labels_exact:
 ```
 
 # Preventive Maintenance & Failure Modes
+
+> **Why This Rule Exists:** Survey and drawing errors become permanent foundations, mismatched parts, or boundary disputes if left unchecked.
 
 | Component / Step | Interval | Failure Symptom | Corrective Action |
 |---|---|---|---|

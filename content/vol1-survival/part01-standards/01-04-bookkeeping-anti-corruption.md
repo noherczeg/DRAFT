@@ -6,7 +6,7 @@ part: 1
 version: "1.1"
 scaffolding: false
 tier: "village"
-depends_on: ["1.1", "1.3"]
+depends_on: ["1.1", "1.2", "1.3"]
 page_budget: 20
 diagram_ratio_target: 0.41
 fact_audit_status: "unverified"
@@ -27,7 +27,7 @@ Require two sign-offs for high-value or public stock.
 
 | Field | Required entry |
 |---|---|
-| Date | ISO 8601 date |
+| Date | ISO 8601 date from [1.2] |
 | Account | Approved account name |
 | Debit | Positive debit amount |
 | Credit | Equal credit amount |
@@ -153,6 +153,8 @@ labels_exact:
 ```
 
 # Preventive Maintenance & Failure Modes
+
+> **Why This Rule Exists:** Regular reconciliation prevents small omission or custody errors from becoming irreversible financial loss.
 
 | Component / Step | Interval | Failure Symptom | Corrective Action |
 |---|---|---|---|

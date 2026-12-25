@@ -6,7 +6,7 @@ part: 1
 version: "1.1"
 scaffolding: false
 tier: "village"
-depends_on: ["1.1", "1.3"]
+depends_on: ["1.1"]
 page_budget: 25
 diagram_ratio_target: 0.41
 fact_audit_status: "unverified"
@@ -18,7 +18,9 @@ fact_verified_by: []
 ## Rules
 
 [STD-01] Write every measure in strict SI units.
-Use mm, m, km, g, kg, L, s, K, °C, Pa, bar, N, N·m, J, W, kW, V, A, Ω, and Hz.
+Use mm, m, km, g, kg, L, s, K, °C, Pa, bar, N, N·m, J, W, kW, V, A, Ω, Hz, mol/L, and mg/kg.
+
+> **Why This Rule Exists:** Unit-conversion and rounding errors can silently change dimensions and invalidate safety margins (NIST SP 811, 2008; NASA Mars Climate Orbiter Mishap Investigation Board, 1999).
 
 [METHOD] Print the approved unit table beside every scale, counter, and test station.
 Reject mixed units before work starts.
@@ -33,9 +35,6 @@ Use local reference standards rather than memory.
 | Mass | Kilogram reference mass | Check balance zero and repeatability |
 | Time | Stable oscillator or astronomical signal | Compare two clocks daily |
 | Temperature | Fixed-reference instrument | Use a second instrument in a controlled check |
-
-[FACT] Unit conversion mistakes can create unsafe dimensions.
-<!-- source: NEEDS_VERIFICATION: cite a metrology reference during final domain review -->
 
 Mark the origin and date on every master reference.
 Protect it from heat, impact, corrosion, and unauthorized adjustment.
@@ -72,7 +71,7 @@ labels_exact:
 
 [STD-03] Write dates as YYYY-MM-DD.
 Write clocks as 24-hour HH:MM:SS.
-Record UTC after reliable radio time signals exist in [11.5].
+Record UTC only after a reliable regional time signal is established.
 
 Use a local label for each regional timezone.
 Never use a day-month or month-day calendar in technical logs.
@@ -146,6 +145,8 @@ labels_exact:
 ```
 
 # Preventive Maintenance & Failure Modes
+
+> **Why This Rule Exists:** Drift, damage, or mixed units invalidate every later measurement until the reference is checked.
 
 | Component / Step | Interval | Failure Symptom | Corrective Action |
 |---|---|---|---|
