@@ -17,26 +17,29 @@ fact_verified_by: []
 
 ## Purpose
 
-[METHOD] Use one visual language before local dialect becomes a repair bottleneck.
-Teach shape, color, texture, direction, and action with the same signs in every workshop.
+[METHOD] Establish one controlled visual vocabulary before local variants become repair bottlenecks.
+Teach shape, color, texture, direction, and action with consistent signs.
 
 Build the visual dictionary in a public reference room.
 Keep paper, chalk, and painted workshop copies in agreement.
 
 ## Core Symbols
 
-Use these categories for all village signs:
+[METHOD] Use shape, color, and texture together so one faded cue cannot change the meaning.
+The following village signs are provisional; they do not replace the locked pipe codes in [2.2] or road signs in [5.1].
+Give each meaning its own shape so it survives complete color loss.
 
-| Category | Required visual rule | Reading direction |
-|---|---|---|
-| Safe | Green band, circle, smooth outline | Read first |
-| Warning | Yellow border, triangle, raised border | Read before action |
-| Stop/Lockout | Red band, octagon, crossed bar | Read before energy release |
-| Mandatory | Blue field, circle, fixed arrow | Read during task |
-| Information | White field, square, line icon | Read for context |
+| Meaning | Color | Shape | Raised cue | Required action |
+|---|---|---|---|---|
+| Safe condition | Green | Square | Check mark | Read the stated condition; do not infer approval |
+| Warning | Yellow | Triangle, point up | Border | Pause and read the hazard before action |
+| Stop | Red | Octagon | Crossed bar | Do not operate or release energy |
+| Mandatory action | Blue | Circle | Arrow | Perform the stated action |
+| Information | White | Wide rectangle | Single horizontal line | Read for context; no action is required |
 
-[STD-09] Distinguish potable water, wastewater, fuel, steam, and chemical pipes.
-Use the pipe codes in [2.2]; keep the color and texture samples in the public reference board.
+A stop sign gives an instruction; it does not lock out equipment.
+These colors classify signs, not pipe contents.
+Teach pipe colors and textures only from [2.2].
 
 ```diagram-spec
 id: fig-1-1-01
@@ -47,34 +50,38 @@ dimensions_mm: 170x110
 elements:
   - Two-sided public reference board
   - Shape-coded action symbols
-  - Pipe color and texture samples
+  - Color samples paired with shapes
+  - Texture samples paired with shapes
 labels_exact:
-  - "SAFE"
+  - "SAFE CONDITION"
   - "WARNING"
   - "STOP"
-  - "MANDATORY"
-  - "POTABLE"
-  - "WASTEWATER"
-  - "FUEL"
-  - "STEAM"
-  - "CHEMICAL"
+  - "MANDATORY ACTION"
+  - "INFORMATION"
 ```
 
 ## Core Vocabulary
 
-Define a term only once.
-Link later uses to that definition.
+[METHOD] Give each specialist term one controlled meaning and one defining section.
+Use the controlled glossary; do not create competing local definitions.
+Link the first use in each subsection to its defining section.
 
-[METHOD] Print a term card with four fields: term, spoken explanation, drawing, and required action.
+Print a term card with these fields: term, plain-language meaning, drawing, distinguishing example, counter-example, and required action.
 Approve new terms through a two-person workshop review.
+Record synonyms and ambiguous terms instead of silently reusing them.
 
-Use these first-use conventions:
+| Term | Defined in | Controlled meaning | Common misuse to reject |
+|---|---|---|---|
+| Verify | [1.1] | Compare observed evidence with a stated requirement | Assuming a task is correct because it was completed |
+| Lock out | [1.1] | Isolate energy sources and physically prevent operation until an authorized release | Switching off a control without preventing restart |
+| Calibration | [1.2] | Establishing a relation between reference values and indications, including their uncertainties | Adjusting an instrument until readings merely look plausible |
+| Tolerance | [1.3] | Permitted variation from a specified dimension or value | The measuring instrument's error |
+| Accuracy | [1.5] | Closeness of agreement between a measured value and a true quantity value | Calling repeated agreement accuracy |
+| Precision | [1.5] | Closeness of agreement among replicate indications | Treating consistent readings as proof of correctness |
 
-1. Use a concrete noun.
-2. Add a measurable limit.
-3. Replace pronouns with named parts.
-4. Use "lock out" for isolation.
-5. Use "verify" only after a check.
+[METHOD] Test each card with a learner who has not seen the lesson.
+Ask the learner to identify the meaning, select the correct action, and reject the counter-example.
+Revise the card when different readers draw different conclusions.
 
 ```diagram-spec
 id: fig-1-1-02
@@ -102,13 +109,15 @@ Use a four-stage progression:
 
 | Stage | Apprentice action | Trainer check |
 |---|---|---|
-| Watch | Name parts and hazards | Accuracy of observation |
-| Assist | Perform prepared steps | Two-person confirmation |
+| Watch | Name parts and hazards | Each part and hazard named correctly |
+| Assist | Perform prepared steps | Trainer confirms each step before the next |
 | Perform | Complete a task under supervision | Independent inspection |
 | Teach | Explain the drawing and limits | Learner demonstration |
 
 [METHOD] Rotate each learner through separate station, inspection, and documentation roles.
-Never allow one person to teach and certify the same work.
+The trainer may demonstrate and supervise practice.
+Assign a different qualified assessor to assess and certify the learner.
+Never allow anyone to certify a learner they trained or work they performed.
 
 ## Lesson Procedure
 
@@ -121,22 +130,23 @@ Never allow one person to teach and certify the same work.
 7. Record the pass or failure.
 8. Log the lesson in the workshop record.
 
-> **Why This Rule Exists:** Separate demonstration, performance, and certification prevents hidden skill loss.
+> **Why This Rule Exists:** An assessor who did not train the learner can see skill gaps the trainer has come to overlook.
 
 ## Communication Checks
 
-[METHOD] Reserve independent two-person checks for high-consequence steps.
-Have the second person read or derive the value before seeing the first person's result.
-Avoid routine checks that create fatigue and rubber-stamp behavior.
-(Swain & Guttmann, 1983; ISMP Canada, 2005; ISMP, 2015.)
+[METHOD] Reserve independent double checks [1.5] for defined high-consequence steps.
+Have the second person derive or read the value before seeing the first person's result.
+Avoid routine duplication that creates fatigue and rubber-stamp behavior.
 
-Use a closed-loop phrase:
+Use closed-loop communication for instructions:
 
-* Sender states the instruction.
-* Receiver repeats it.
-* Sender confirms or corrects it.
+* Sender states the instruction and its limit.
+* Receiver repeats both.
+* Sender confirms or corrects the readback.
+* Receiver acts, then reports the observed result.
 
-Apply this rule to valve positions, electrical isolation, lifting loads, and medical handoffs.
+Closed-loop readback does not replace an independent physical check.
+Use the appropriate later trade procedure for valves, electrical isolation, lifting, or medical handoffs.
 
 ```diagram-spec
 id: fig-1-1-03
@@ -156,13 +166,16 @@ labels_exact:
   - "ACT"
 ```
 
-# Preventive Maintenance & Failure Modes
+## Preventive Maintenance & Failure Modes
 
-> **Why This Rule Exists:** Visible signs and signed records prevent skill, inspection, and hazard information from disappearing as workers rotate.
+[METHOD] Use these provisional intervals until local condition and usage records support a reviewed revision.
+Inspect after damage or conflicting reports even when the next scheduled interval has not arrived.
 
-| Component / Step | Interval | Failure Symptom | Corrective Action |
+> **Why This Rule Exists:** Regular checks limit the time conflicting terms, damaged signs, or missing sign-offs can guide work.
+
+| Component / Step | Interval and trigger | Failure Symptom | Corrective Action |
 |---|---|---|---|
-| Reference-room dictionary | Monthly | Cards conflict or terms change | Reconcile against workshop copies |
-| Pipe and safety signs | Monthly | Fading, peeling, wrong symbol | Repaint or replace the sign |
-| Apprenticeship record | Weekly | Missing trainer sign-off | Suspend independent work until recheck |
-| Closed-loop drill | Weekly | Receiver omits key limit | Repeat the drill and retrain |
+| Reference-room dictionary | Monthly and after any proposed term change | Cards conflict or meanings change | Quarantine conflicting cards; reconcile against the controlled glossary |
+| Safety signs | Monthly and after fading, impact, or alteration | Missing cue, wrong symbol, or ambiguous meaning | Stop affected work; restore all required cues and verify with a reader |
+| Apprenticeship record | Before independent work and weekly during training | Missing assessor sign-off, or assessor also trained the learner or performed the work | Suspend independent work until a qualified independent assessor rechecks |
+| Closed-loop drill | Weekly and after a communication failure | Receiver omits a key limit or copies without understanding | Repeat with independent readback and retrain |

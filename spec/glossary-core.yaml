@@ -7,6 +7,30 @@ unit_system: "SI-only"
 
 terms:
   # --- VOL I: STANDARDS, WATER, SHELTER, AG & MEDICINE ---
+  - term: "Verify"
+    defined_in: "1.1"
+    definition: "Compare observed evidence with a stated requirement."
+
+  - term: "Lock Out"
+    defined_in: "1.1"
+    definition: "Isolate energy sources and physically prevent operation until an authorized release. The two-person custody procedure is the separate Lockout Protocol [8.5]."
+
+  - term: "Calibration"
+    defined_in: "1.2"
+    definition: "Establishing a relation between reference values and instrument indications, including their uncertainties; not the same as adjustment."
+
+  - term: "Tolerance"
+    defined_in: "1.3"
+    definition: "Permitted variation from a specified dimension or value; not the measuring instrument's error."
+
+  - term: "Accuracy"
+    defined_in: "1.5"
+    definition: "Closeness of agreement between a measured value and a true quantity value; a qualitative concept."
+
+  - term: "Precision"
+    defined_in: "1.5"
+    definition: "Closeness of agreement among replicate indications under specified conditions."
+
   - term: "First-Angle Projection"
     defined_in: "1.3"
     definition: "Orthographic drawing standard [STD-04] where the left-side view is placed to the right of the front view, marked by a mandatory projection cone symbol."

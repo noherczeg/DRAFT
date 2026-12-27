@@ -19,27 +19,73 @@ fact_verified_by: []
 
 [METHOD] Treat every local improvement as a test.
 Separate an observation from a guess.
-Change one major variable at a time.
-Keep a control, where practical.
+Define planned factors and a comparable control or baseline.
+Change one factor at a time for simple comparisons.
+Do not assume this approach detects interactions between factors.
 Record results and repeat key tests.
 
 Test sequence:
 
-1. State the problem.
-2. Record the baseline.
-3. Form a reversible hypothesis.
-4. Define a pass and fail limit.
-5. Run the controlled test.
-6. Record the result.
-7. Repeat with an independent operator.
-8. Publish the update or reject the change.
+1. State the problem and measurable response.
+2. Record the baseline and relevant conditions.
+3. State a falsifiable hypothesis.
+4. Define acceptance and rejection criteria before testing.
+5. Change one planned factor while holding other conditions constant where practical.
+6. Randomize trial order when order or learning could bias the result.
+7. Run the controlled test and preserve every raw result.
+8. Repeat trials to estimate variability.
+9. Repeat with an independent operator when operator effects matter.
+10. Review effect size, variability, limitations, and contrary evidence.
+11. Adopt, revise, or reject the change against the criteria from step 4.
+
+A consistent effect can still be too small to matter in practice.
+
+A control is a comparable baseline, not necessarily an untreated subject.
+An independent operator checks reproducibility; that person does not replace repeated trials.
+Make the tested process change reversible where practical.
 
 [METHOD] Compare local process changes against a recorded baseline.
 Hold empirical limits and locked compatibility specifications fixed.
-Record results before adopting a changed method (Box, Hunter, & Hunter, 2005; Shewhart, 1939).
+Record results before adopting a changed method.
 
 Use this rule to improve furnaces, soil practice, water filters, and shop layouts.
 Never localize thermodynamics, stoichiometry, toxicity, or lethal limits.
+Do not infer causation from a before-and-after comparison alone; weather, operators, materials, and learning can change together.
+
+## Basic Statistics
+
+[FACT] For observations $x_1,\ldots,x_n$, the arithmetic mean is $\bar{x}=\sum_{i=1}^{n}x_i/n$.
+The median is the middle ordered value, or the mean of the two middle values when $n$ is even.
+<!-- source: NIST/SEMATECH e-Handbook of Statistical Methods, Measures of Location -->
+
+[FACT] Sample variance is $s^2=\sum_{i=1}^{n}(x_i-\bar{x})^2/(n-1)$ for $n>1$.
+Sample standard deviation is $s=\sqrt{s^2}$ and retains the measurement unit.
+<!-- source: NIST/SEMATECH e-Handbook of Statistical Methods, Measures of Scale -->
+
+[METHOD] Record every observation, its unit, conditions, and order before calculating summaries.
+Report $n$, minimum, maximum, mean, median, and sample standard deviation when $n>1$.
+Use the median and range alongside the mean when extreme values may distort the result.
+Do not calculate sample standard deviation for one observation.
+Do not discard an outlier without a documented measurement or assignment cause.
+
+Worked example using five length readings in mm: 10, 11, 10, 12, 12.
+
+$$\bar{x}=\frac{10+11+10+12+12}{5}=11\ \text{mm}$$
+
+$$s=\sqrt{\frac{(-1)^2+0^2+(-1)^2+1^2+1^2}{5-1}}=1\ \text{mm}$$
+
+Order the readings as 10, 10, 11, 12, 12.
+The median is 11 mm and the range is 2 mm.
+These statistics describe this sample; they do not prove that the process is stable or accurate.
+
+[FACT] Measurement precision is closeness of agreement among indications from replicate measurements under specified conditions.
+Measurement accuracy is closeness of agreement between a measured quantity value and a true quantity value.
+Accuracy is a qualitative concept, not a numerical quantity.
+<!-- source: JCGM 200:2012, International vocabulary of metrology, concepts 2.13 and 2.15 -->
+
+[FACT] Measurement uncertainty is a non-negative parameter characterizing dispersion of values attributed to a measurand.
+It can include systematic and random components; repeated-reading standard deviation alone is not the complete uncertainty.
+<!-- source: JCGM 200:2012, International vocabulary of metrology, concept 2.26 -->
 
 ```diagram-spec
 id: fig-1-5-01
@@ -66,37 +112,40 @@ labels_exact:
 
 Design for fatigue, distraction, hearing loss, and low light.
 Use clear labels and short procedures.
-Place controls so one wrong direction cannot hide.
+Make control direction and the resulting action unambiguous.
 
-[METHOD] Apply a two-person rule to isolation, hazardous dosing, pressure release, and trade-critical dimensions.
-One person acts.
-The second person verifies the actual state.
+[METHOD] Apply an independent double check, defined here, before hazardous or irreversible release.
+Limit the first person to safe, reversible preparation until the check is complete.
+The second person independently derives the required value and reads the actual state without seeing the first result.
+Compare both results and stop on disagreement.
 
-> **Why This Rule Exists:** Independent verification catches uncontrolled isolation, dosing, pressure, or dimensional errors before release.
+> **Why This Rule Exists:** Independent derivation catches shared assumptions and copying errors that simultaneous observation can miss.
 
-Use closed-loop communication:
+[METHOD] Use two people when a task requires simultaneous control.
+For example, one person can maintain an exclusion zone during a hazardous release.
+Do not relabel every paired task as an independent check.
 
-* State the limit.
-* Repeat the instruction.
-* Confirm the observed position.
-* Act only after confirmation.
+Use the closed-loop communication sequence in [1.1] for spoken instructions.
+Readback confirms that the instruction was heard; it does not confirm the equipment state.
 
 ## Checklists
 
-Create checklists for repeated tasks.
-List only actions that must be observed.
-Include a named stop condition.
-Require a signature after completion.
+[METHOD] Create checklists for repeated tasks when omission could cause harm or loss.
+List critical actions in workflow order and state the required evidence for each.
+Include a named stop condition and the person authorized to release it.
+Record completion after the action, not in advance.
 
-Do not convert a checklist into a memory exercise.
-Read it aloud at the work site.
+Do not convert a checklist into a memory exercise or a substitute for training.
+Read and perform it at the work site; do not require reading aloud when that creates a new hazard.
+Signatures show who performed or verified [1.1] an action, not that the action was necessarily effective.
 
-## Blameless Review
+## Blameless Incident Review
 
-Run a review after a near miss or failure.
-Protect the reporter from blame.
-Find the broken control, not the guilty person.
-Separate human error from system design.
+Run a blameless incident review after a near miss or failure.
+Protect good-faith reporting from retaliation.
+Find broken controls and contributing conditions before examining individual conduct.
+Distinguish honest error, at-risk behavior, and reckless or deliberate misconduct.
+Handle suspected misconduct in a separate process; blameless does not mean unaccountable.
 
 Review fields:
 
@@ -105,9 +154,9 @@ Review fields:
 | Event | Observable facts |
 | State | Equipment and environmental condition |
 | Barrier | Control that failed or worked |
-| Immediate cause | Direct event |
+| Immediate cause | Act or condition that directly produced the event |
 | System cause | Process, training, or design gap |
-| Correction | Reversible action |
+| Correction | Action addressing the identified cause |
 | Verification | Independent evidence |
 | Owner | Named responsible person |
 
@@ -123,7 +172,7 @@ dimensions_mm: 170x110
 elements:
   - Incident
   - Evidence
-  - Blameless review
+  - Blameless incident review
   - Barrier correction
   - Independent verification
 labels_exact:
@@ -134,14 +183,16 @@ labels_exact:
   - "VERIFY"
 ```
 
-## Preventive Maintenance
+## Preventive Maintenance Calendars
 
-Use a calendar tied to [1.2].
-Separate inspection, lubrication, cleaning, calibration, and replacement.
+Use a calendar tied to the local time procedure in [1.2].
+Separate inspection, lubrication, cleaning, calibration [1.2], and replacement.
 Record due date, actual date, result, and next due date.
 
-[METHOD] Replace an uncertain maintenance part at its approved interval.
-Do not extend an interval because the part appears sound.
+[METHOD] Set each interval from the equipment maker, an empirical limit, or documented local failure evidence.
+Label provisional intervals as [METHOD] and review them using operating history.
+Replace each part that has a replacement interval when that interval ends.
+Do not extend an interval because the part appears sound; obtain an approved evidence-based revision first.
 
 > **Why This Rule Exists:** Latent wear can remain invisible until a load, heat, or vibration cycle triggers failure.
 
@@ -165,11 +216,15 @@ labels_exact:
   - "RECHECK"
 ```
 
-# Preventive Maintenance & Failure Modes
+## Preventive Maintenance & Failure Modes
 
-| Component / Step | Interval | Failure Symptom | Corrective Action |
+[METHOD] Treat review intervals as provisional and tighten them when records show ambiguity, overdue work, or repeated failures.
+
+> **Why This Rule Exists:** Scheduled review prevents unsafe or misleading controls from remaining in use between incidents.
+
+| Component / Step | Interval and trigger | Failure Symptom | Corrective Action |
 |---|---|---|---|
-| Checklist review | Monthly | Unused or repeated ambiguous step | Rewrite and test with a supervised operator |
-| Blameless review | After each near miss | Fault redirected to a person | Pause, protect reporting, and review barriers |
-| Test record | Before any approval | Missing baseline or repeat | Reject the result and repeat the test |
-| Maintenance calendar | Weekly | Overdue or missing sign-off | Tag equipment out of service and assign the work |
+| Checklist review | Monthly and after each related incident | Ambiguous, unused, or unverifiable step | Stop affected use; rewrite and test with a supervised operator |
+| Blameless incident review | After each near miss or failure | Evidence suppressed, misconduct excused, or honest error punished | Protect good-faith reporting, preserve evidence, and separate system and conduct findings |
+| Test record | Before any approval | Missing raw data, baseline, repeat, or required randomization | Reject the conclusion and repeat the affected test |
+| Maintenance calendar | Weekly and at every handoff | Overdue critical work or missing result | Follow the equipment-specific overdue rule; lock out the equipment when that rule requires it [1.1] |

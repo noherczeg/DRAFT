@@ -23,22 +23,29 @@ Cross out errors with a single line.
 Keep the original entry visible.
 Never erase or conceal a correction.
 
-Require two sign-offs for high-value or public stock.
+Require independent authorization and review for every public-stock movement.
+Define any high-value threshold before using it to select review intensity.
 
 | Field | Required entry |
 |---|---|
 | Date | ISO 8601 date from [1.2] |
-| Account | Approved account name |
-| Debit | Positive debit amount |
-| Credit | Equal credit amount |
-| Evidence | Receipt or issue chit |
+| Transaction | Sequential identifier |
+| Account | Approved account name and normal balance class |
+| Debit | Left-side posting; its effect depends on the account class |
+| Credit | Right-side posting; its effect depends on the account class |
+| Evidence | Receipt, issue chit, or count record |
 | Operator | Person entering record |
 | Reviewer | Independent person |
 
-[FACT] A valid double-entry transaction leaves total debits equal to total credits.
-<!-- source: Primary Reference: STD-05 -->
+[STD-05] Post equal total debits and credits for every transaction.
+Balanced totals are necessary but do not prove correct accounts, amounts, ownership, or custody.
 
-> **Why This Rule Exists:** Equal totals expose omissions and concealment before inventory or trust fails.
+[METHOD] Classify accounts before posting.
+Assets and expenses normally increase with debits and decrease with credits.
+Liabilities, equity, and income normally increase with credits and decrease with debits.
+Record quantities in supporting stock records; post their approved accounting value in the ledger.
+
+> **Why This Rule Exists:** Equal totals can hide omitted transactions, wrong accounts, and offsetting errors, so independent evidence and reconciliation remain necessary.
 
 ```diagram-spec
 id: fig-1-4-01
@@ -64,27 +71,43 @@ labels_exact:
 
 Assign three different roles:
 
-1. Custodian stores the material.
-2. Recorder issues the ledger entry.
-3. Reviewer reconciles the count and entry.
+1. Custodian stores and releases material against authorization.
+2. Recorder issues the ledger entry from evidence.
+3. Reviewer independently reconciles the count and entry.
 
-The custodian cannot approve the same withdrawal.
+A person outside these three roles authorizes each withdrawal.
+The custodian cannot authorize a withdrawal from the stock they hold.
 The recorder cannot control the stock.
-The reviewer cannot perform both roles.
+The reviewer cannot perform either role being reviewed.
 
-[METHOD] Rotate role assignments at planned intervals.
+[METHOD] Rotate role assignments at planned intervals without allowing rotation to erase accountability.
 Document transfers, shortages, and corrections during each handoff.
+Two signatures do not establish independence when both people performed the same work or copied the same unchecked value.
 
 ## Transaction Procedure
 
-1. Identify buyer, seller, or internal user.
-2. Count and inspect the goods.
-3. Issue a numbered receipt.
-4. Record debit and credit.
-5. Obtain independent review.
-6. Archive evidence.
-7. Reconcile the stock count.
-8. Sign the closure.
+1. Identify buyer, seller, or internal user and the authorizing record.
+2. Count and inspect the goods independently of the custodian when practical.
+3. Issue a sequentially numbered receipt or issue chit.
+4. Select the affected accounts from their normal balance classes.
+5. Record equal debit and credit amounts in the declared accounting unit.
+   Keep physical quantities only in linked supporting quantity records.
+6. Obtain independent review of accounts, amounts, evidence, and custody.
+7. Archive the evidence with the transaction identifier.
+8. Reconcile physical stock to its supporting quantity record.
+9. Investigate differences before signing closure.
+
+Worked stock issue:
+
+* Issue 10 kg of grain from public stock to a workshop.
+* Decrease Public Grain Stock by 10 kg and increase Workshop Stock by 10 kg in quantity records.
+* If the approved valuation is 2 accounting units per kg, debit Workshop Stock Asset 20 accounting units.
+* Credit Public Grain Stock Asset 20 accounting units in the financial ledger.
+* Retain the issue chit, valuation basis, and both quantity balances.
+* Do not record the transfer as an expense merely because public stock decreased; expense recognition depends on use or consumption.
+
+A balanced entry can still use the wrong accounts.
+Reconcile account balances, source evidence, and physical quantities independently.
 
 ```diagram-spec
 id: fig-1-4-02
@@ -117,20 +140,20 @@ Use a written fact sheet:
 * What independent check applies.
 * What remedy is reversible.
 
-Use separate roles for advocate, recorder, and decision reviewer.
-Keep the dispute log out of the personal ledger.
+Assign different people as advocate for each party, recorder, and decision maker.
+Keep the dispute log separate from the financial ledger; link them by transaction identifier.
 
 [METHOD] Begin with a reversible remedy.
 Pause irreversible allocation until evidence is reconciled.
-Escalate only after the fact sheet is complete.
+Escalate an unresolved dispute only after the fact sheet is complete.
 
 ## Public Audit
 
 Publish account totals and stock counts in a public reference room.
 Protect individual privacy while exposing public custody.
-Audit a sample of transactions and full public high-value transactions.
+Audit every high-value public transaction and a sample of the rest.
 
-> **Why This Rule Exists:** Public totals deter hidden transfers while role separation catches ordinary errors.
+> **Why This Rule Exists:** Published totals let people outside the three roles detect errors or collusion within them.
 
 ```diagram-spec
 id: fig-1-4-03
@@ -147,18 +170,21 @@ elements:
 labels_exact:
   - "LEDGER"
   - "STOCK"
-  - "PROOF"
-  - "POST"
+  - "EVIDENCE"
+  - "PUBLISH"
   - "RECONCILE"
 ```
 
-# Preventive Maintenance & Failure Modes
+## Preventive Maintenance & Failure Modes
 
-> **Why This Rule Exists:** Regular reconciliation prevents small omission or custody errors from becoming irreversible financial loss.
+[METHOD] Use provisional intervals until transaction volume and local loss history support a reviewed revision.
+Reconcile after every suspected loss or custody breach even between scheduled counts.
 
-| Component / Step | Interval | Failure Symptom | Corrective Action |
+> **Why This Rule Exists:** Frequent independent reconciliation limits the time an omission or custody error can remain hidden.
+
+| Component / Step | Interval and trigger | Failure Symptom | Corrective Action |
 |---|---|---|---|
-| Ledger balance | Weekly | Debits do not equal credits | Freeze posting and reconcile from the last close |
-| Public stock count | Monthly | Physical stock differs from ledger | Investigate evidence and corrected entries |
-| Role assignment | Quarterly | One person holds custody and review | Reassign duties and recheck prior records |
-| Dispute log | Monthly | Missing evidence or unsigned remedy | Suspend allocation until the record is complete |
+| Ledger balance | Before every close | Debits differ from credits, or balanced entries lack evidence | Freeze posting; trace source records and independently review accounts |
+| Public stock count | Monthly and after suspected loss | Physical quantity differs from the supporting stock record | Secure stock, preserve evidence, investigate, and post a reviewed correction |
+| Role assignment | Before each handoff and monthly | One person controls incompatible custody and review tasks | Separate duties and independently recheck affected transactions |
+| Dispute log | Before remedy and monthly | Missing evidence, conflicting facts, or unsigned remedy | Suspend irreversible allocation until the record is complete |

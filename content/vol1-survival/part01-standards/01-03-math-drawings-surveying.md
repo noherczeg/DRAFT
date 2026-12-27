@@ -20,9 +20,13 @@ fact_verified_by: []
 [STD-04] Use first-angle orthographic projection.
 Print the projection cone symbol in every title block.
 
-Place the plan above the elevation.
-Place the left view to the right of the front view.
-Add dimensions outside the object outline.
+Place the front elevation above the plan.
+Place the left-side view to the right of the front view.
+Place the right-side view to the left of the front view.
+Name each view for the side viewed.
+Position that view on the opposite side of the front view after unfolding the projection planes.
+
+> **Why This Rule Exists:** Mixing first-angle and third-angle layouts reverses view positions and can produce incorrectly machined or built parts.
 
 ```diagram-spec
 id: fig-1-3-01
@@ -31,64 +35,90 @@ scale: 1:10
 projection: first-angle-cone-required
 dimensions_mm: 170x110
 elements:
-  - Front view
-  - Plan view
-  - Left side view
+  - Front elevation in upper-center view position
+  - Plan directly below front elevation
+  - Left-side view directly right of front elevation
+  - Right-side view directly left of front elevation
+  - Projection lines connecting related views
   - Title block
   - Projection cone symbol
 labels_exact:
-  - "FRONT"
-  - "PLAN"
-  - "LEFT"
+  - "RIGHT-SIDE VIEW"
+  - "FRONT ELEVATION"
+  - "LEFT-SIDE VIEW"
+  - "PLAN BELOW FRONT"
   - "FIRST ANGLE"
   - "DIMENSIONS MM"
 ```
 
 ## Dimension Rules
 
-Use dimension lines outside the object.
-Use mm for all small dimensions.
-Use m for site and building dimensions.
-Give an overall dimension and enough detail for fabrication.
+[METHOD] Use dimension lines outside the object where practical.
+Use mm for component dimensions and m for site dimensions.
+Give overall and feature dimensions without requiring the maker to scale the drawing.
 
-[FACT] Orthographic views must not be mirrored relative to the first-angle layout.
-<!-- source: Primary Reference: STD-04 -->
+[METHOD] Mark tolerances on the feature or in the title block.
+A tolerance states permitted variation in the part, not the measuring instrument's error.
+State the unit in the title block and beside every critical limit.
 
-Mark tolerances in the title block or on the feature.
-Write the unit once in the title block and repeat it beside every critical limit.
+> **Why This Rule Exists:** Without a stated tolerance and unit, two workshops can accept different parts from the same drawing.
 
-## Practical Arithmetic
+## Practical Arithmetic and Geometry
 
-Use ratios before decimals.
-Keep a written calculation trace.
-Have a second person check any result that controls safety or load.
+[METHOD] Carry units through every calculation and round only the final result.
+Have a second person independently derive results that control safety or load.
+Check the result with an estimate before recording it.
 
-Worked checks:
+Worked area example:
 
-* Convert drawings only once.
-* Carry units through each line.
-* Round only at the final result.
-* Retain enough significant digits for inspection.
+$$A = 2.5\,\text{m} \times 4\,\text{m} = 10\,\text{m}^2$$
 
-[METHOD] Use the 100 mm modular grid for village buildings.
-Apply [STD-07] only after the 100 mm (1M) grid is adopted in [2.4].
+Worked rectangular volume example:
+
+$$V = 2.5\,\text{m} \times 4\,\text{m} \times 0.2\,\text{m} = 2\,\text{m}^3 = 2{,}000\,\text{L}$$
+
+[FACT] For a right triangle, $a^2+b^2=c^2$, where $c$ is the hypotenuse.
+<!-- source: Euclid, Elements, Book I, Proposition 47 -->
+
+Worked diagonal example:
+
+$$c=\sqrt{(3\,\text{m})^2+(4\,\text{m})^2}=5\,\text{m}$$
+
+[FACT] Conversely, if $a^2+b^2=c^2$, the angle opposite $c$ is a right angle.
+<!-- source: Euclid, Elements, Book I, Proposition 48 -->
+
+[FACT] Similar triangles have equal corresponding angles and proportional corresponding sides.
+<!-- source: Euclid, Elements, Book VI, Definition 1 and Proposition 4 -->
+
+[METHOD] Use a 3–4–5 triangle to check a right angle.
+From the corner, measure 3 m along one side and 4 m along the other.
+Adjust the corner until the distance between those two marks measures 5 m within the recorded survey tolerance.
+
+[METHOD] Use explicit dimensions for Part 1 exercises.
+Apply the building grid in [2.4] to buildings only, not to unrelated objects.
 
 ## Surveying
 
-Establish a fixed origin and two reference points.
-Mark control points out of normal traffic.
-Use a third point to close the triangle.
+[METHOD] Establish a fixed origin and two protected reference points.
+Measure the baseline repeatedly and record its observed spread before laying out dependent points.
+Protect reference points from traffic and construction.
 
 Survey procedure:
 
-1. Establish a known baseline.
-2. Mark both ends with durable stakes.
-3. Sight the work point.
-4. Record distance and angle.
-5. Repeat from the second station.
-6. Compare both plots.
-7. Correct the control, not the field stakes.
-8. Mark the accepted coordinates.
+1. Mark stations A and B with durable stakes.
+2. Measure baseline AB and have a second person check its length independently.
+3. At A, measure the horizontal angle between B and work point C.
+4. At B, measure the horizontal angle between A and work point C.
+5. Repeat both angles and record every reading with its unit.
+6. Calculate C from the baseline length and the two angles.
+7. Tape AC or BC and compare it with the calculated distance.
+8. Investigate disagreement before moving any field stake.
+9. Record the accepted coordinates, method, observed spread, and reviewer.
+
+Agreement does not prove correctness when both observations share the same error.
+Use a closed traverse returning to a known point when the layout requires area or boundary control.
+Compare closure error with the preset limit.
+Never force closure by silently adjusting measurements.
 
 ```diagram-spec
 id: fig-1-3-02
@@ -101,7 +131,7 @@ elements:
   - Two survey stations
   - Work point
   - Repeated sight lines
-  - Floodplain reference
+  - Independent tape check
 labels_exact:
   - "A"
   - "B"
@@ -112,24 +142,25 @@ labels_exact:
 
 ## Site Checks
 
-Check slope, drainage, property boundaries, and flood risk before cutting foundations.
-Use the separate floodplain and zoning guidance in [2.5] before site approval.
+[METHOD] Record slope, drainage, boundaries, and visible flood evidence during the survey.
+Do not approve a site from this survey alone; use the siting guidance in [2.5].
 
-[METHOD] Survey a simple site twice.
+[METHOD] Survey a simple site twice using independent observations.
 First lay out by taped distances.
-Then verify with a crossed sight line.
-Stop when the methods disagree.
+Then verify [1.1] with intersecting sight lines.
+Stop when the methods disagree beyond the preset comparison limit.
 
-> **Why This Rule Exists:** Unresolved survey disagreement can move a foundation or boundary beyond repair.
+> **Why This Rule Exists:** Unresolved survey disagreement can place a permanent foundation or boundary in the wrong position.
 
-## Scale and Paper
+## Scale and Reproduction
 
-[STD-06] Use ISO A-series archival paper.
-Preserve the 1:√2 aspect ratio.
-Keep A4 at 210x297 mm, A3 at 297x420 mm, and A5 at 148x210 mm.
+[METHOD] Use available archival paper for Part 1 working drawings.
+Mark every drawing scale as the ratio of drawing length to corresponding object length.
+State the unit system separately from the scale.
 
-Draw cutout templates at true 1:1 only when intended.
-Mark every other scale in the title block.
+Draw cutout templates at 1:1 only when intended and include a 50 mm calibration [1.2] bar.
+Verify the printed bar before cutting; do not scale dimensions from an unverified reproduction.
+Adopt the standard paper sizes when the production procedure in [5.4] is in use.
 
 ```diagram-spec
 id: fig-1-3-03
@@ -138,25 +169,28 @@ scale: 1:1
 projection: first-angle-cone-required
 dimensions_mm: 170x110
 elements:
-  - A4 border
+  - Sheet border
   - Title block
-  - Drawing scale
+  - Drawing scale ratio
   - Projection cone
   - Revision field
+  - 50 mm calibration bar
 labels_exact:
-  - "A4 210x297 mm"
+  - "50 mm CALIBRATION"
   - "SCALE"
   - "REVISION"
   - "FIRST ANGLE"
 ```
 
-# Preventive Maintenance & Failure Modes
+## Preventive Maintenance & Failure Modes
 
-> **Why This Rule Exists:** Survey and drawing errors become permanent foundations, mismatched parts, or boundary disputes if left unchecked.
+[METHOD] Recheck controls after impact, flooding, nearby excavation, or suspected disturbance, not only at calendar intervals.
 
-| Component / Step | Interval | Failure Symptom | Corrective Action |
+> **Why This Rule Exists:** Periodic and event-triggered checks prevent displaced references from silently controlling later layouts.
+
+| Component / Step | Interval and trigger | Failure Symptom | Corrective Action |
 |---|---|---|---|
-| Survey baseline | Monthly | Stake moved or obscured | Restore from the two fixed control points |
-| Drawing scale | Before issue | Mixed units or wrong scale | Reject and redraw the title block and dimensions |
-| Survey instrument | Weekly | Drift or unstable sight | Recheck baseline; remove instrument if drift repeats |
-| Control-point record | Quarterly | Duplicate or missing origin | Suspend layout and reconcile the survey log |
+| Survey baseline | Monthly and after disturbance | Stake moved, obscured, or closure exceeds the preset limit | Suspend layout; independently restore and document the control |
+| Drawing projection and scale | Before every issue | Mixed projection, wrong view position, or unverified reproduction | Reject the drawing; correct views and verify the calibration bar |
+| Survey instrument | Before use and weekly | Repeated readings disagree beyond the recorded instrument limit | Remove from service and identify measurements requiring repetition |
+| Control-point record | Monthly and at every handoff | Duplicate origin, missing evidence, or unexplained adjustment | Suspend dependent layout and reconcile the raw survey log |
