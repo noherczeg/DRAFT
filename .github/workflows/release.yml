@@ -52,7 +52,8 @@ jobs:
             texlive-latex-extra \
             texlive-fonts-recommended \
             texlive-pictures \
-            fonts-liberation
+            fonts-liberation \
+            lmodern
 
       - name: Build inside-cover reference and all three volumes
         run: make cover vol1 vol2 vol3
