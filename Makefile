@@ -26,29 +26,12 @@ PANDOC_COMMON := \
 
 # Helper: extract ordered existing .md files for a given volume number (1, 2, or 3)
 define get_vol_files
-$(shell $(PYTHON) -c ' \
-import sys, yaml; from pathlib import Path; \
-toc = yaml.safe_load(Path("$(TOC_YAML)").read_text(encoding="utf-8")); \
-vol = next(v for v in toc["volumes"] if v["volume"] == $(1)); \
-files = []; missing = 0; \
-for p in vol["parts"]: \
-    for s in p["subsections"]: \
-        fp = Path("content") / vol["slug"] / p["slug"] / s["file"]; \
-        if fp.exists(): files.append(str(fp)); \
-        else: missing += 1; \
-if missing: sys.stderr.write(f"[vol$(1)] Note: {missing} subsection(s) not yet drafted — compiling {len(files)} existing file(s).\n"); \
-print(" ".join(files)) \
-')
+$(shell $(PYTHON) $(BUILD_DIR)/toc_query.py files $(1))
 endef
 
 # Helper: extract volume title from spec/toc-master.yaml
 define get_vol_title
-$(shell $(PYTHON) -c ' \
-import yaml; from pathlib import Path; \
-toc = yaml.safe_load(Path("$(TOC_YAML)").read_text(encoding="utf-8")); \
-vol = next(v for v in toc["volumes"] if v["volume"] == $(1)); \
-print(f"Volume {vol[\"volume\"]}: {vol[\"title\"]}") \
-')
+$(shell $(PYTHON) $(BUILD_DIR)/toc_query.py title $(1))
 endef
 
 .PHONY: all lint lint-release cover vol1 vol2 vol3 preview clean help

@@ -2,6 +2,7 @@
 
 % --- PAGE GEOMETRY (Strict 1-Page A4, 10 mm margins) ---
 \usepackage[a4paper, margin=10mm]{geometry}
+\usepackage{amsmath}
 \usepackage{fontspec}
 \usepackage{xcolor}
 \usepackage{tikz}
@@ -232,9 +233,9 @@
     }
     \foreach \x in {0,10,...,50} {
       \draw[thick] (\x mm, 0) -- (\x mm, 4.5mm);
-      \node[above, font=\tiny\texttt] at (\x mm, 4.5mm) {\x};
+      \node[above, font=\tiny\ttfamily] at (\x mm, 4.5mm) {\x};
     }
-    \node[right, font=\tiny\texttt] at (50mm, 2mm) {mm};
+    \node[right, font=\tiny\ttfamily] at (50mm, 2mm) {mm};
   \end{tikzpicture}
 \end{minipage}
 
